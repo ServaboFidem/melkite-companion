@@ -12,7 +12,8 @@ type Limits = {
   /** Which of the three Trisagion hymns this line belongs to. */
   form?: Trisagion;
 };
-export type Item = Limits & { text: string } & (
+/** music names a part in liturgy-music.json and a line of it, as "part/line". */
+export type Item = Limits & { text: string; music?: string } & (
   | { kind: 'people'; note?: string }
   | { kind: 'cue'; who: string }
   | { kind: 'rubric' | 'title' }
@@ -20,6 +21,8 @@ export type Item = Limits & { text: string } & (
   | { kind: 'reading'; text: 'Epistle' | 'Gospel' }
   /** text names the place whose proper hymns go here */
   | { kind: 'proper'; text: Slot }
+  /** Sung from the tone of the week; shown only with the music */
+  | { kind: 'music' }
 );
 export type Section = { id: string; chip: string; title: string; items: Item[] };
 

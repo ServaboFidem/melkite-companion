@@ -22,7 +22,8 @@ type Line = {
   name?: string;
   form?: Trisagion;
 };
-export type Sung = { label: string; text?: string; verse?: string };
+/** score names the hymn's music, if there is any. */
+export type Sung = { label: string; text?: string; verse?: string; score?: string };
 
 export const propers = data as unknown as {
   source: string;
@@ -64,18 +65,19 @@ const besideSunday = (line: Line, date: string) =>
 
 function resurrectional(date: string): Sung | null {
   const tone = weekday(date) === 0 && calendar[date]?.tone;
-  return tone ? { label: `Resurrectional Troparion (Tone ${tone})`, text: propers.resurrection[tone - 1]! } : null;
+  return tone ? { label: `Resurrectional Troparion (Tone ${tone})`, text: propers.resurrection[tone - 1]!, score: `tone-${tone}/troparion` } : null;
 }
 
 function sung(line: Line, slot: Slot, date: string): Sung[] {
   const hymns = line.hymn ? propers.hymns[line.hymn]! : undefined;
   const base = `${LABELS[slot]} of ${hymns?.name ?? line.name}`;
   if (!hymns) return [{ label: base }];
-  const hymn = hymns[slot === 'antiphon' || slot === 'thanksgiving' ? 'troparion' : slot]!;
+  const place = slot === 'antiphon' || slot === 'thanksgiving' ? 'troparion' : slot;
+  const hymn = hymns[place]!;
   const octave = (slot === 'entrance' || slot === 'kinonikon') && besideSunday(line, date);
   const label = (h: Hymn) => `${octave ? 'Or, in the octave: ' : ''}${base}${h.tone ? ` (Tone ${h.tone})` : ''}`;
-  const all = [{ ...hymn, label: label(hymn) }];
-  if (slot === 'hirmos' && hymns.hirmos2) all.push({ ...hymns.hirmos2, label: `Or: ${label(hymns.hirmos2)}` });
+  const all: Sung[] = [{ ...hymn, label: label(hymn), score: `${line.hymn}/${place}` }];
+  if (slot === 'hirmos' && hymns.hirmos2) all.push({ ...hymns.hirmos2, label: `Or: ${label(hymns.hirmos2)}`, score: `${line.hymn}/hirmos2` });
   return all;
 }
 
@@ -102,6 +104,15 @@ export function replacesOrdinary(slot: Slot, date: string): boolean {
   if (slot === 'antiphon') return propersFor(slot, date).length > 0;
   const line = linesFor(slot, date)[0];
   return !!line && !((slot === 'entrance' || slot === 'kinonikon') && besideSunday(line, date));
+}
+
+/** The tone of the week, on Sundays that take their Prokimenon and Alleluia from it. */
+export function ordinaryTone(date: string): number | undefined {
+  if (weekday(date) !== 0 || replacesOrdinary('entrance', date)) return undefined;
+  const pascha = paschaOf(date.slice(0, 4));
+  // From the first Sunday of Lent to Pentecost, each Sunday has its own.
+  if (pascha && date >= addDays(pascha, -42) && date <= addDays(pascha, 49)) return undefined;
+  return calendar[date]?.tone ?? undefined;
 }
 
 export const trisagionFor = (date: string): Trisagion => linesFor('trisagion', date)[0]?.form ?? 'ordinary';

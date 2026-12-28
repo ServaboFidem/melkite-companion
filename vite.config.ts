@@ -13,7 +13,16 @@ export default defineConfig({
     !process.env.VITEST && cloudflare(),
     VitePWA({
       registerType: 'autoUpdate',
-      workbox: { globPatterns: ['**/*.{js,css,html,woff2,png,svg}'] },
+      workbox: {
+        globPatterns: ['**/*.{js,css,html,woff2,png,svg}'],
+        // Other melodies are fetched, and kept, when someone first opens them.
+        globIgnores: ['music/more/**'],
+        runtimeCaching: [{
+          urlPattern: /\/music\/more\//,
+          handler: 'StaleWhileRevalidate',
+          options: { cacheName: 'melodies', cacheableResponse: { statuses: [200] } },
+        }],
+      },
       manifest: {
         name: 'Melkite Companion',
         short_name: 'Melkite',

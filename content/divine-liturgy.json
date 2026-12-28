@@ -25,6 +25,7 @@
     {
      "kind": "people",
      "note": "To be repeated after each petition",
+     "music": "litany/mercy",
      "text": "Lord, have mercy."
     },
     {
@@ -34,6 +35,7 @@
     },
     {
      "kind": "people",
+     "music": "litany/toyou",
      "text": "To You, O Lord."
     },
     {
@@ -74,6 +76,7 @@
     },
     {
      "kind": "people",
+     "music": "first-antiphon/refrain",
      "text": "Through the prayers of the Theotokos, O Savior, save us!"
     },
     {
@@ -114,6 +117,7 @@
     },
     {
      "kind": "people",
+     "music": "first-antiphon/last",
      "text": "Through the prayers of the Theotokos, O Savior, save us!"
     },
     {
@@ -170,13 +174,15 @@
     },
     {
      "kind": "people",
-     "text": "O Son of God who are risen from the dead, save us who sing to You: Alleluia!",
-     "when": "sunday"
+     "when": "sunday",
+     "music": "second-antiphon/sunday",
+     "text": "O Son of God who are risen from the dead, save us who sing to You: Alleluia!"
     },
     {
      "kind": "people",
-     "text": "Through the prayers of Your saints, O Lord, save us!",
-     "when": "weekday"
+     "when": "weekday",
+     "music": "second-antiphon-weekday/refrain",
+     "text": "Through the prayers of Your saints, O Lord, save us!"
     },
     {
      "kind": "cue",
@@ -232,6 +238,7 @@
     },
     {
      "kind": "people",
+     "music": "incarnation/hymn",
      "text": "O Only-Begotten Son and Word of God, immortal as You are, You condescended for our salvation to be incarnate of the holy Theotokos and ever-Virgin Mary, and without undergoing change, You became man; You were crucified, O Christ God, and You crushed death by Your death; You who are One of the Holy Trinity, equal in glory with the Father and the Holy Spirit, save us."
     },
     {
@@ -285,9 +292,10 @@
     },
     {
      "kind": "people",
-     "text": "O Son of God who are wonderful in Your saints, save us who sing to You: Alleluia!",
      "when": "weekday",
-     "unless": "antiphon"
+     "unless": "antiphon",
+     "music": "third-antiphon-weekday/refrain",
+     "text": "O Son of God who are wonderful in Your saints, save us who sing to You: Alleluia!"
     },
     {
      "kind": "cue",
@@ -338,20 +346,23 @@
     {
      "kind": "cue",
      "who": "Priest",
-     "text": "Come let us worship and bow down before Christ.",
-     "unless": "entrance"
+     "unless": "entrance",
+     "music": "entrance/come",
+     "text": "Come let us worship and bow down before Christ."
     },
     {
      "kind": "people",
-     "text": "O Son of God, who are risen from the dead, save us who sing to You: Alleluia.",
      "when": "sunday",
-     "unless": "entrance"
+     "unless": "entrance",
+     "music": "entrance/sunday",
+     "text": "O Son of God, who are risen from the dead, save us who sing to You: Alleluia."
     },
     {
      "kind": "people",
-     "text": "O Son of God, who are wonderful in Your saints, save us who sing to You: Alleluia",
      "when": "weekday",
-     "unless": "entrance"
+     "unless": "entrance",
+     "music": "entrance/weekday",
+     "text": "O Son of God, who are wonderful in Your saints, save us who sing to You: Alleluia"
     },
     {
      "kind": "proper",
@@ -384,7 +395,6 @@
     },
     {
      "kind": "people",
-     "text": "O Never-Failing Protectress of Christians and their ever-present intercessor before the Creator, despise not the petitions of us sinners, but in your goodness extend your help to us who call upon you with confidence. Hasten, O Theotokos, to intercede for us, for you have always protected those who honor you.",
      "unless": "kondakion",
      "when": [
       "sunday",
@@ -393,7 +403,9 @@
       3,
       4,
       5
-     ]
+     ],
+     "music": "kondakion/hymn",
+     "text": "O Never-Failing Protectress of Christians and their ever-present intercessor before the Creator, despise not the petitions of us sinners, but in your goodness extend your help to us who call upon you with confidence. Hasten, O Theotokos, to intercede for us, for you have always protected those who honor you."
     },
     {
      "kind": "rubric",
@@ -435,13 +447,15 @@
     {
      "kind": "people",
      "note": "Three times",
-     "text": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us.",
-     "form": "ordinary"
+     "form": "ordinary",
+     "music": "trisagion/holy",
+     "text": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us."
     },
     {
      "kind": "people",
-     "text": "Glory be to the Father and to the Son and to the Holy Spirit, now and always and forever and ever. Amen.",
-     "form": "ordinary"
+     "form": "ordinary",
+     "music": "trisagion/glory",
+     "text": "Glory be to the Father and to the Son and to the Holy Spirit, now and always and forever and ever. Amen."
     },
     {
      "kind": "people",
@@ -456,8 +470,9 @@
     },
     {
      "kind": "people",
-     "text": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us.",
-     "form": "ordinary"
+     "form": "ordinary",
+     "music": "trisagion/last",
+     "text": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us."
     },
     {
      "kind": "rubric",
@@ -467,13 +482,15 @@
     {
      "kind": "people",
      "note": "Three times",
-     "text": "All of you who have been baptized into Christ, have put on Christ. Alleluia.",
-     "form": "baptized"
+     "form": "baptized",
+     "music": "baptized/hymn",
+     "text": "All of you who have been baptized into Christ, have put on Christ. Alleluia."
     },
     {
      "kind": "people",
-     "text": "Glory be to the Father and to the Son and to the Holy Spirit, now and always and forever and ever, Amen.",
-     "form": "baptized"
+     "form": "baptized",
+     "music": "baptized/glory",
+     "text": "Glory be to the Father and to the Son and to the Holy Spirit, now and always and forever and ever, Amen."
     },
     {
      "kind": "people",
@@ -499,18 +516,21 @@
     {
      "kind": "people",
      "note": "Three times",
-     "text": "We bow in worship before Your Cross, O Master, and we give praise to Your Holy Resurrection.",
-     "form": "cross"
+     "form": "cross",
+     "music": "cross/hymn",
+     "text": "We bow in worship before Your Cross, O Master, and we give praise to Your Holy Resurrection."
     },
     {
      "kind": "people",
-     "text": "Glory be to the Father and to the Son and to the Holy Spirit, now and always and forever and ever, Amen.",
-     "form": "cross"
+     "form": "cross",
+     "music": "cross/glory",
+     "text": "Glory be to the Father and to the Son and to the Holy Spirit, now and always and forever and ever, Amen."
     },
     {
      "kind": "people",
-     "text": "and we give praise to your Holy Resurrection.",
-     "form": "cross"
+     "form": "cross",
+     "music": "cross/last",
+     "text": "and we give praise to your Holy Resurrection."
     },
     {
      "kind": "cue",
@@ -534,6 +554,12 @@
      "kind": "cue",
      "who": "Deacon",
      "text": "Let us be attentive!"
+    },
+    {
+     "kind": "music",
+     "when": "sunday",
+     "music": "prokimenon/refrain",
+     "text": "Sunday Prokimenon"
     },
     {
      "kind": "rubric",
@@ -566,6 +592,7 @@
     },
     {
      "kind": "people",
+     "music": "alleluia/alleluia",
      "text": "Alleluia. Alleluia. Alleluia."
     },
     {
@@ -596,6 +623,7 @@
     },
     {
      "kind": "people",
+     "music": "gospel/spirit",
      "text": "And to your spirit."
     },
     {
@@ -605,6 +633,7 @@
     },
     {
      "kind": "people",
+     "music": "gospel/glory",
      "text": "Glory to You, O Lord. Glory to You."
     },
     {
@@ -634,6 +663,7 @@
     {
      "kind": "people",
      "note": "three times - to be repeated after each petition.",
+     "music": "ektene/mercy",
      "text": "Lord, have mercy."
     },
     {
@@ -805,6 +835,7 @@
     },
     {
      "kind": "people",
+     "music": "cherubic/hymn",
      "text": "We who mystically represent the Cherubim, and sing to the Life-Giving Trinity the thrice-holy hymn, let us lay aside all earthly cares, to receive the King of all."
     },
     {
@@ -823,6 +854,7 @@
     },
     {
      "kind": "people",
+     "music": "cherubic/king",
      "text": "Amen. Invisibly escorted by angel hosts. Alleluia! Alleluia! Alleluia!"
     },
     {
@@ -855,6 +887,7 @@
     },
     {
      "kind": "people",
+     "music": "anaphora/peace",
      "text": "And to your spirit."
     },
     {
@@ -864,6 +897,7 @@
     },
     {
      "kind": "people",
+     "music": "anaphora/trinity",
      "text": "The Father, the Son and the Holy Spirit, Trinity, one in essence and undivided."
     },
     {
@@ -909,6 +943,7 @@
     },
     {
      "kind": "people",
+     "music": "anaphora/mercy",
      "text": "A mercy of peace, a sacrifice of praise."
     },
     {
@@ -918,6 +953,7 @@
     },
     {
      "kind": "people",
+     "music": "anaphora/spirit",
      "text": "And with your spirit."
     },
     {
@@ -927,6 +963,7 @@
     },
     {
      "kind": "people",
+     "music": "anaphora/lift",
      "text": "We lift them up to the Lord."
     },
     {
@@ -936,6 +973,7 @@
     },
     {
      "kind": "people",
+     "music": "anaphora/fitting",
      "text": "It is fitting and right."
     },
     {
@@ -945,6 +983,7 @@
     },
     {
      "kind": "people",
+     "music": "anaphora/holy",
      "text": "Holy, Holy, Holy, Lord of Sabaoth, Heaven and earth are filled with Your glory. Hosanna in the highest. Blessed is He who comes in the name of the Lord. Hosanna in the highest."
     },
     {
@@ -954,6 +993,7 @@
     },
     {
      "kind": "people",
+     "music": "anaphora/body",
      "text": "Amen."
     },
     {
@@ -963,6 +1003,7 @@
     },
     {
      "kind": "people",
+     "music": "anaphora/blood",
      "text": "Amen."
     },
     {
@@ -972,6 +1013,7 @@
     },
     {
      "kind": "people",
+     "music": "anaphora/praise",
      "text": "We praise You, we bless You, we give thanks to You, O Lord, and we pray to You, O our God."
     },
     {
@@ -1031,8 +1073,9 @@
     },
     {
      "kind": "people",
-     "text": "It is truly right to call you blessed, O Theotokos. You are ever-blessed and all-blameless, and the Mother of our God. Higher in honor than the Cherubim and more glorious beyond compare than the Seraphim, you gave birth to God the Word in virginity. You are truly Theotokos, you do we exalt.",
-     "unless": "hirmos"
+     "unless": "hirmos",
+     "music": "truly-right/hymn",
+     "text": "It is truly right to call you blessed, O Theotokos. You are ever-blessed and all-blameless, and the Mother of our God. Higher in honor than the Cherubim and more glorious beyond compare than the Seraphim, you gave birth to God the Word in virginity. You are truly Theotokos, you do we exalt."
     },
     {
      "kind": "rubric",
@@ -1051,6 +1094,7 @@
     },
     {
      "kind": "people",
+     "music": "remember/hymn",
      "text": "Remember all men and women."
     },
     {
@@ -1108,6 +1152,7 @@
     {
      "kind": "people",
      "note": "To be repeated after each petition.",
+     "music": "aitesis/grant",
      "text": "Grant this, O Lord."
     },
     {
@@ -1117,6 +1162,7 @@
     },
     {
      "kind": "people",
+     "music": "aitesis/toyou",
      "text": "To You, O Lord."
     },
     {
@@ -1166,6 +1212,7 @@
     },
     {
      "kind": "people",
+     "music": "amen/amen",
      "text": "Amen"
     }
    ]
@@ -1187,6 +1234,7 @@
     },
     {
      "kind": "people",
+     "music": "one-is-holy/hymn",
      "text": "One is Holy, one is Lord, Jesus Christ, to the glory of God the Father. Amen."
     },
     {
@@ -1201,9 +1249,10 @@
     },
     {
      "kind": "people",
-     "text": "Praise the Lord from the heavens! Praise Him in the highest. Alleluia.",
      "when": "sunday",
-     "unless": "kinonikon"
+     "unless": "kinonikon",
+     "music": "communion-sunday/hymn",
+     "text": "Praise the Lord from the heavens! Praise Him in the highest. Alleluia."
     },
     {
      "kind": "rubric",
@@ -1213,9 +1262,10 @@
     },
     {
      "kind": "people",
-     "text": "You make Your angels like winds and Your ministers like blazing fires. Alleluia.",
      "when": 1,
-     "unless": "kinonikon"
+     "unless": "kinonikon",
+     "music": "communion-weekday/1",
+     "text": "You make Your angels like winds and Your ministers like blazing fires. Alleluia."
     },
     {
      "kind": "rubric",
@@ -1225,9 +1275,10 @@
     },
     {
      "kind": "people",
-     "text": "The just shall be remembered forever. Alleluia.",
      "when": 2,
-     "unless": "kinonikon"
+     "unless": "kinonikon",
+     "music": "communion-weekday/2",
+     "text": "The just shall be remembered forever. Alleluia."
     },
     {
      "kind": "rubric",
@@ -1237,9 +1288,10 @@
     },
     {
      "kind": "people",
-     "text": "I will take the Chalice of salvation and call upon the name of the Lord. Alleluia.",
      "when": 3,
-     "unless": "kinonikon"
+     "unless": "kinonikon",
+     "music": "communion-weekday/3",
+     "text": "I will take the Chalice of salvation and call upon the name of the Lord. Alleluia."
     },
     {
      "kind": "rubric",
@@ -1249,9 +1301,10 @@
     },
     {
      "kind": "people",
-     "text": "Their voice has gone forth over the whole world, and their words to the limits of the universe. Alleluia",
      "when": 4,
-     "unless": "kinonikon"
+     "unless": "kinonikon",
+     "music": "communion-weekday/4",
+     "text": "Their voice has gone forth over the whole world, and their words to the limits of the universe. Alleluia"
     },
     {
      "kind": "rubric",
@@ -1320,6 +1373,7 @@
     },
     {
      "kind": "people",
+     "music": "blessed-is-he/hymn",
      "text": "Amen, Amen. Blessed is He who comes in the name of the Lord. The Lord is God and He has appeared to us."
     },
     {
@@ -1332,6 +1386,7 @@
     },
     {
      "kind": "people",
+     "music": "supper/hymn",
      "text": "Receive me now, O Son of God, as a participant in Your mystical supper, for I will not betray Your mystery to Your enemies, nor give You a kiss like Judas, but like the thief I confess You: Remember me, O Lord, in Your kingdom."
     }
    ]
@@ -1352,8 +1407,9 @@
     },
     {
      "kind": "people",
-     "text": "We have seen the True Light, we have received the Heavenly Spirit, we have found the True Faith, worshipping the undivided Trinity who has saved us.",
-     "unless": "thanksgiving"
+     "unless": "thanksgiving",
+     "music": "true-light/hymn",
+     "text": "We have seen the True Light, we have received the Heavenly Spirit, we have found the True Faith, worshipping the undivided Trinity who has saved us."
     },
     {
      "kind": "rubric",
@@ -1375,6 +1431,7 @@
     },
     {
      "kind": "people",
+     "music": "let-our-mouth/hymn",
      "text": "Let our mouth be filled with Your praise, O Lord, for You have counted us worthy to share Your holy, immortal, and spotless Mysteries; keep us in sanctification that we may sing Your glory, meditating on Your holiness all the day. Alleluia, Alleluia, Alleluia."
     },
     {
@@ -1423,6 +1480,7 @@
     },
     {
      "kind": "people",
+     "music": "in-the-name/hymn",
      "text": "In the name of the Lord."
     },
     {
@@ -1449,6 +1507,7 @@
     {
      "kind": "people",
      "note": "Three times",
+     "music": "blessed-be/hymn",
      "text": "Amen. Blessed be the name of the Lord, now and forever."
     },
     {

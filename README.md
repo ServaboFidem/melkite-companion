@@ -46,3 +46,23 @@ A correction reaches phones after the app is rebuilt and redeployed, the next ti
   - The Exaltation of the Cross is treated as a feast of the Lord in the Thanksgiving.
   - The Divine Body is in the book but not in the calendar, so it is left out.
 - The screen is always the Liturgy of St. John Chrysostom, even on days when St. Basil's is served.
+
+## Music in the Liturgy
+
+The Music view shows scores under the sung parts.
+
+- `content/liturgy-music.json` lists the melodies for each part. The first is the default. In `content/divine-liturgy.json`, `"music": "part/line"` ties a line of text to it. `"compare": false` skips the check that the score's words match the text.
+- `content/scores.json` and `public/music/` are generated, so don't edit them by hand. Default melodies, and those chosen by the tone of the week, are saved for offline use. The rest, in `public/music/more/`, are saved when first opened.
+
+To take in corrected scores (needs Python and `pip install pymupdf`):
+
+    python scripts/import-music.py <to-serve-as-cantor folder> <hymnal PDF>
+
+The fixed parts come from *To Serve As Cantor*, <https://github.com/benyipkly/to-serve-as-cantor>, and the changing hymns from the Melkite hymnal.
+
+For a cantor to check:
+
+- *To Serve As Cantor* is marked "draft: cantor review pending". Its `music.json` has review notes for each score, a few about uncertain notes.
+- The simple Ektene response is the score the book titles "Ecumenic Prayer".
+- The Prokimenon and Alleluia follow the tone of the week, except on feasts with their own Entrance Hymn and from the first Sunday of Lent to Pentecost. Then no Prokimenon is shown, and the Alleluia is the simple one. Other special Sundays, such as those before Christmas, are not handled.
+- There is no music for the Friday and Saturday communion hymns, because the book sets different words, nor for the Creed, the Our Father, the Saturday Kontakion, or the Entrance Hymns of Lazarus Saturday and Thomas Sunday.

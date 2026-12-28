@@ -1,0 +1,156 @@
+{
+ "source": "Music: To Serve As Cantor, Diocese of Newton",
+ "parts": {
+  "litany": [
+   {"name":"Simple, A","compare":false,"scores":{"mercy":["p014-short-responses-litanya-1"],"toyou":["p014-short-responses-toyou-1"]}},
+   {"name":"Simple, B","compare":false,"scores":{"mercy":["p014-short-responses-litanyb-1"],"toyou":["p014-short-responses-toyou-1"]}},
+   {"name":"Tone 5","compare":false,"scores":{"mercy":["p056-litany-fifth-english-responses-1"]}},
+   {"name":"Tone 5, shorter","compare":false,"scores":{"mercy":["p056-litany-fifth-short-responses-1"]}},
+   {"name":"Tone 5, Greek","compare":false,"scores":{"mercy":["p055-litany-fifth-greek-responses-1"]}},
+   {"name":"Tone 8","compare":false,"scores":{"mercy":["p054-litany-eighth-english-responses-1"]}},
+   {"name":"Tone 8, shorter","compare":false,"scores":{"mercy":["p055-litany-eighth-short-responses-1"]}},
+   {"name":"Tone 8, Greek","compare":false,"scores":{"mercy":["p054-litany-eighth-greek-responses-1"]}}
+  ],
+  "first-antiphon": [
+   {"name":"Simple","scores":{"refrain":["p014-first-antiphon-refrain-1"],"last":["p014-first-antiphon-glory-1"]}},
+   {"name":"Tone 2","scores":{"refrain":["p062-first-antiphon-tone-two-english-1"]}},
+   {"name":"Tone 2, Arabic","compare":false,"scores":{"refrain":["p062-first-antiphon-tone-two-arabic-1"]}},
+   {"name":"Tone 5","scores":{"refrain":["p061-first-antiphon-tone-five-refrain-1"],"last":["p061-first-antiphon-tone-five-lasttime-1"]}}
+  ],
+  "second-antiphon": [
+   {"name":"Simple","scores":{"sunday":["p014-second-antiphon-sunday-1"]}},
+   {"name":"Tone 2","scores":{"sunday":["p063-second-antiphon-tone-two-english-1"]}},
+   {"name":"Tone 2, Arabic","compare":false,"scores":{"sunday":["p063-second-antiphon-tone-two-arabic-1"]}},
+   {"name":"Tone 5","scores":{"sunday":["p061-second-antiphon-tone-five-refrain-1"]}}
+  ],
+  "second-antiphon-weekday": [
+   {"name":"Simple","scores":{"refrain":["p015-second-antiphon-weekdays-weekdays-1"]}}
+  ],
+  "incarnation": [
+   {"name":"Simple","scores":{"hymn":["p020-hymn-of-the-incarnation-only-1","p020-hymn-of-the-incarnation-change-1","p020-hymn-of-the-incarnation-one-1"]}},
+   {"name":"Tone 4","scores":{"hymn":["p063-incarnation-tone-four-onlybegotten-1","p063-incarnation-tone-four-crucified-1","p063-incarnation-tone-four-trinity-1"]}},
+   {"name":"Tone 5","scores":{"hymn":["p061-incarnation-tone-five-onlybegotten-1","p061-incarnation-tone-five-virgin-1","p061-incarnation-tone-five-trinity-1"]}},
+   {"name":"More solemn","scores":{"hymn":["p064-incarnation-solemn-onlybegotten-1","p064-incarnation-solemn-virgin-1","p064-incarnation-solemn-death-1"]}}
+  ],
+  "third-antiphon-weekday": [
+   {"name":"Simple","scores":{"refrain":["p015-third-antiphon-weekdays-weekdays-1"]}}
+  ],
+  "entrance": [
+   {"name":"Simple","scores":{"come":["p020-little-entrance-come-1"],"sunday":["p021-entrance-refrain-sunday-sunday-1"],"weekday":["p021-entrance-refrain-weekdays-weekdays-1"]}}
+  ],
+  "kondakion": [
+   {"name":"Simple","scores":{"hymn":["p068-kondakion-theotokos-protectress-1","p068-kondakion-theotokos-hasten-1"]}}
+  ],
+  "trisagion": [
+   {"name":"Simple","scores":{"holy":["p021-trisagion-holy-1"],"glory":["p021-trisagion-glory-1"],"last":["p021-trisagion-last-1"]}},
+   {"name":"Tone 2","scores":{"holy":["p069-trisagion-tone-2-holygod-1"],"glory":["p069-trisagion-tone-2-glory-1"]}},
+   {"name":"Tone 3, English, Greek and Arabic","compare":false,"scores":{"holy":["p070-trisagion-tone-3-holygod-1"],"glory":["p070-trisagion-tone-3-glory-1"]}},
+   {"name":"Tone 4","scores":{"holy":["p069-trisagion-tone-4-holygod-1"],"glory":["p069-trisagion-tone-4-glory-1"]}}
+  ],
+  "baptized": [
+   {"name":"Simple","scores":{"hymn":["p022-all-of-you-baptized-1"],"glory":["p022-all-of-you-glory-1"]}}
+  ],
+  "cross": [
+   {"name":"Simple","scores":{"hymn":["p021-we-bow-in-worship-cross-1"],"glory":["p021-we-bow-in-worship-glory-1"],"last":["p021-we-bow-in-worship-praise-1"]}}
+  ],
+  "prokimenon": [
+   {"name":"Tone 1","tone":1,"scores":{"refrain":["p070-prokimenon-tone-1-refrain-1","p070-prokimenon-tone-1-conclusion-1"]}},
+   {"name":"Tone 2","tone":2,"scores":{"refrain":["p071-prokimenon-tone-2-refrain-1","p071-prokimenon-tone-2-cantor-1","p071-prokimenon-tone-2-all-1"]}},
+   {"name":"Tone 3","tone":3,"scores":{"refrain":["p071-prokimenon-tone-3-refrain-1","p071-prokimenon-tone-3-conclusion-1"]}},
+   {"name":"Tone 4","tone":4,"scores":{"refrain":["p071-prokimenon-tone-4-refrain-1","p071-prokimenon-tone-4-cantor-1","p071-prokimenon-tone-4-all-1"]}},
+   {"name":"Tone 5","tone":5,"scores":{"refrain":["p072-prokimenon-tone-5-refrain-1","p072-prokimenon-tone-5-conclusion-1"]}},
+   {"name":"Tone 6","tone":6,"scores":{"refrain":["p072-prokimenon-tone-6-refrain-1","p072-prokimenon-tone-6-conclusion-1"]}},
+   {"name":"Tone 7","tone":7,"scores":{"refrain":["p072-prokimenon-tone-7-refrain-1","p072-prokimenon-tone-7-conclusion-1"]}},
+   {"name":"Tone 8","tone":8,"scores":{"refrain":["p073-prokimenon-tone-8-refrain-1","p073-prokimenon-tone-8-conclusion-1"]}}
+  ],
+  "alleluia": [
+   {"name":"Simple","scores":{"alleluia":["p014-short-responses-alleluia-1"]}},
+   {"name":"Tone 1","tone":1,"scores":{"alleluia":["p045-alleluia-1-tone1-1"]}},
+   {"name":"Tone 2","tone":2,"scores":{"alleluia":["p045-alleluia-2-tone2-1"]}},
+   {"name":"Tone 3","tone":3,"scores":{"alleluia":["p045-alleluia-3-tone3-1"]}},
+   {"name":"Tone 4","tone":4,"scores":{"alleluia":["p045-alleluia-4-tone4-1"]}},
+   {"name":"Tone 5","tone":5,"scores":{"alleluia":["p045-alleluia-5-tone5-1"]}},
+   {"name":"Tone 6","tone":6,"scores":{"alleluia":["p045-alleluia-6-tone6-1"]}},
+   {"name":"Tone 7","tone":7,"scores":{"alleluia":["p045-alleluia-7-tone7-1"]}},
+   {"name":"Tone 8","tone":8,"scores":{"alleluia":["p045-alleluia-8-tone8-1"]}},
+   {"name":"Tone 1, second melody","scores":{"alleluia":["p073-alleluia-tone-1-alleluia-1"]}},
+   {"name":"Tone 2, second melody","scores":{"alleluia":["p073-alleluia-tone-2-alleluia-1"]}}
+  ],
+  "gospel": [
+   {"name":"Simple","scores":{"spirit":["p014-gospel-spirit-1"],"glory":["p014-gospel-glory-1"]}},
+   {"name":"English and Greek","compare":false,"scores":{"glory":["p074-gospel-response-glory-1"]}}
+  ],
+  "ektene": [
+   {"name":"Simple","scores":{"mercy":["p014-ecumenic-prayer-mercy-1"]}},
+   {"name":"English and Greek","compare":false,"scores":{"mercy":["p074-insistent-litany-first-1","p074-insistent-litany-second-1","p074-insistent-litany-kyrie-1"]}}
+  ],
+  "cherubic": [
+   {"name":"Simple","scores":{"hymn":["p022-cherubic-hymn-cherubim-1"],"king":["p022-cherubic-hymn-welcome-1"]}},
+   {"name":"Simple, alternate","scores":{"hymn":["p022-cherubic-alternate-cherubim-1","p022-cherubic-alternate-care-1"],"king":["p022-cherubic-alternate-king-1"]}},
+   {"name":"Tone 8","scores":{"hymn":["p078-cherubic-hymn-tone-8-we-1","p078-cherubic-hymn-tone-8-let-1"],"king":["p078-cherubic-hymn-tone-8-king-1"]}},
+   {"name":"Tone 8, shorter","scores":{"hymn":["p079-cherubic-hymn-short-we-1","p079-cherubic-hymn-short-let-1"],"king":["p079-cherubic-hymn-short-king-1"]}}
+  ],
+  "anaphora": [
+   {"name":"Simple","scores":{"trinity":["p027-kiss-of-peace-father-1"],"mercy":["p027-anaphora-mercy-1"],"spirit":["p027-anaphora-spirit-1"],"lift":["p027-anaphora-lift-1"],"fitting":["p027-anaphora-fitting-1"],"holy":["p027-anaphora-holy-1"],"body":["p027-anaphora-body-1"],"blood":["p027-anaphora-blood-1"],"praise":["p027-anaphora-praise-1"]}},
+   {"name":"Tone 5","scores":{"peace":["p083-anaphora-1-spirit-1"],"trinity":["p083-anaphora-1-trinity-1"],"mercy":["p083-anaphora-1-mercy-1"],"spirit":["p083-anaphora-1-andwith-1"],"lift":["p083-anaphora-1-lift-1"],"fitting":["p083-anaphora-1-fitting-1"],"holy":["p083-anaphora-1-holy-1"],"body":["p083-anaphora-1-amen-1"],"blood":["p083-anaphora-1-amenb-1"],"praise":["p083-anaphora-1-praise-1"]}},
+   {"name":"Tone 6","scores":{"trinity":["p084-anaphora-2-trinity-1"],"mercy":["p084-anaphora-2-mercy-1"],"spirit":["p084-anaphora-2-andwith-1"],"lift":["p084-anaphora-2-lift-1"],"fitting":["p084-anaphora-2-fitting-1"],"holy":["p084-anaphora-2-holy-1"],"body":["p084-anaphora-2-amen-1"],"blood":["p084-anaphora-2-amenb-1"],"praise":["p084-anaphora-2-praise-1"]}},
+   {"name":"Tone 7","scores":{"trinity":["p086-anaphora-3-trinity-1"],"mercy":["p086-anaphora-3-mercy-1"],"spirit":["p086-anaphora-3-andwith-1"],"lift":["p086-anaphora-3-lift-1"],"fitting":["p086-anaphora-3-fitting-1"],"holy":["p086-anaphora-3-holy-1"],"body":["p086-anaphora-3-amen-1"],"blood":["p086-anaphora-3-amenb-1"],"praise":["p086-anaphora-3-praise-1"]}}
+  ],
+  "truly-right": [
+   {"name":"Simple","scores":{"hymn":["p028-truly-right-blessed-1","p028-truly-right-higher-1"]}},
+   {"name":"Tone 1","scores":{"hymn":["p087-megalynarion-4-hymn-1"]}},
+   {"name":"Tone 3","scores":{"hymn":["p088-megalynarion-5-hymn-1","p088-megalynarion-5-hymn-2"]}},
+   {"name":"Tone 4","scores":{"hymn":["p088-megalynarion-6-hymn-1","p088-megalynarion-6-hymn-2"]}},
+   {"name":"“In You, O Full of Grace”, for the Liturgy of St. Basil","compare":false,"scores":{"hymn":["p090-megalynarion-basil-creation-1","p090-megalynarion-basil-throne-1"]}}
+  ],
+  "remember": [
+   {"name":"Simple","scores":{"hymn":["p028-remember-remember-1"]}}
+  ],
+  "aitesis": [
+   {"name":"Simple, A","compare":false,"scores":{"grant":["p014-short-responses-litanya-1"],"toyou":["p014-short-responses-toyou-1"]}},
+   {"name":"Simple, B","compare":false,"scores":{"grant":["p014-short-responses-litanyb-1"],"toyou":["p014-short-responses-toyou-1"]}},
+   {"name":"Tone 5, English and Greek","compare":false,"scores":{"grant":["p080-aitisis-tone-5-petitions-1"],"toyou":["p080-aitisis-tone-5-toyou-1"]}},
+   {"name":"Tone 8, English and Arabic","compare":false,"scores":{"grant":["p080-aitisis-tone-8-petitions-1"],"toyou":["p080-aitisis-tone-8-toyou-1"]}}
+  ],
+  "amen": [
+   {"name":"Simple","scores":{"amen":["p028-amen-amen-1"]}}
+  ],
+  "one-is-holy": [
+   {"name":"Simple","scores":{"hymn":["p028-one-is-holy-one-1"]}},
+   {"name":"Tone 5","scores":{"hymn":["p093-one-is-holy-holy-1"]}}
+  ],
+  "communion-sunday": [
+   {"name":"Simple","scores":{"hymn":["p033-praise-the-lord-sunday-1"]}}
+  ],
+  "communion-weekday": [
+   {"name":"Simple","scores":{"1":["p093-daily-koinonika-monday-1"],"2":["p093-daily-koinonika-tuesday-1"],"3":["p093-daily-koinonika-wednesday-1"],"4":["p093-daily-koinonika-thursday-1"]}}
+  ],
+  "blessed-is-he": [
+   {"name":"Simple","scores":{"hymn":["p033-blessed-is-he-blessed-1"]}}
+  ],
+  "supper": [
+   {"name":"Simple","scores":{"hymn":["p033-make-me-this-day-makeme-1","p033-make-me-this-day-makeme-2"]}},
+   {"name":"Tone 4","scores":{"hymn":["p095-make-me-4-hymn-1","p095-make-me-4-hymn-2"]}},
+   {"name":"Tone 6","scores":{"hymn":["p096-make-me-5-receive-1","p096-make-me-5-kiss-1"]}},
+   {"name":"Tone 6, second melody","scores":{"hymn":["p096-make-me-6-receive-1","p096-make-me-6-kiss-1"]}},
+   {"name":"Tone 8","scores":{"hymn":["p097-make-me-7-receive-1","p097-make-me-7-thief-1"]}},
+   {"name":"Tones 6 and 8","scores":{"hymn":["p098-make-me-8-receive-1","p098-make-me-8-enemies-1","p098-make-me-8-thief-1"]}}
+  ],
+  "true-light": [
+   {"name":"Simple","scores":{"hymn":["p033-we-have-seen-light-1"]}},
+   {"name":"Tone 5","scores":{"hymn":["p101-we-have-seen-light-1"]}}
+  ],
+  "let-our-mouth": [
+   {"name":"Simple","scores":{"hymn":["p034-let-our-mouth-mouth-1","p034-let-our-mouth-alleluia-1"]}},
+   {"name":"Tone 2","scores":{"hymn":["p102-let-our-mouths-mouths-1","p102-let-our-mouths-mouths-2"]}}
+  ],
+  "in-the-name": [
+   {"name":"Simple","scores":{"hymn":["p034-in-the-name-name-1"]}}
+  ],
+  "blessed-be": [
+   {"name":"Simple","scores":{"hymn":["p034-blessed-be-the-name-blessed-1"]}},
+   {"name":"Tone 5","scores":{"hymn":["p102-blessed-be-the-name-tone-5-twice-1","p102-blessed-be-the-name-tone-5-third-1"]}},
+   {"name":"Tone 7","scores":{"hymn":["p103-blessed-be-the-name-tone-7-first-1","p103-blessed-be-the-name-tone-7-third-1"]}}
+  ]
+ }
+}
