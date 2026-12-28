@@ -1,0 +1,32 @@
+{
+  "name": "melkite-companion",
+  "version": "0.1.0",
+  "private": true,
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "import-calendar": "node scripts/import-calendar.ts",
+    "deploy": "npm test && tsc --noEmit && cf deploy"
+  },
+  "dependencies": {
+    "@fontsource/cinzel": "^6.0.0",
+    "@fontsource/literata": "^6.0.1",
+    "preact": "^11.3.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.3",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.12",
+    "cf": "^1.4.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "workbox-build": "^7.4.1",
+    "workbox-window": "^7.4.1"
+  }
+}

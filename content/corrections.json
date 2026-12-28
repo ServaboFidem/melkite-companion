@@ -1,0 +1,216 @@
+{
+  "2027-01-10": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Epistle": "Ephesians 4:7-13"
+      }
+    },
+    "set": {
+      "readings": {
+        "Epistle": "Hebrews 13:7-16"
+      }
+    }
+  },
+  "2027-01-31": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Epistle": "1 Corinthians 8:8-13; 9:1-2"
+      }
+    },
+    "set": {
+      "readings": {
+        "Epistle": "1 Corinthians 8:8-13"
+      }
+    }
+  },
+  "2027-02-07": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Epistle": "Romans 13:11-14; 14:1-4"
+      }
+    },
+    "set": {
+      "readings": {
+        "Epistle": "Romans 13:11-14"
+      }
+    }
+  },
+  "2027-02-14": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Epistle": "Hebrews 11:24-40"
+      }
+    },
+    "set": {
+      "readings": {
+        "Epistle": "Hebrews 11:24-26, 32-40; 12:1-2"
+      }
+    }
+  },
+  "2027-03-21": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "tone": 2
+    },
+    "set": {
+      "tone": null
+    }
+  },
+  "2027-05-16": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "tone": 7
+    },
+    "set": {
+      "tone": null
+    }
+  },
+  "2027-05-23": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Epistle": "Hebrews 11:33-40; 12:1-2",
+        "Gospel": "Matthew 10:32-33, 37-38; 19:27-30"
+      }
+    },
+    "set": {
+      "readings": {
+        "Epistle": "Hebrews 11:32-40; 12:1-2",
+        "Gospel": "Matthew 10:32-38; 19:27-30"
+      }
+    }
+  },
+  "2027-06-20": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Gospel": "Matthew 8:28-34; 9:1"
+      }
+    },
+    "set": {
+      "readings": {
+        "Gospel": "Matthew 8:28-34"
+      }
+    }
+  },
+  "2027-07-11": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Epistle": "2 Corinthians 6:1-10"
+      }
+    },
+    "set": {
+      "readings": {
+        "Epistle": "1 Corinthians 1:10-17"
+      }
+    }
+  },
+  "2027-08-22": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Epistle": "2 Corinthians 1:21-24; 2:1-4"
+      }
+    },
+    "set": {
+      "readings": {
+        "Epistle": "2 Corinthians 1:21-24"
+      }
+    }
+  },
+  "2027-09-19": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Epistle": "Galatians 2:16-20"
+      }
+    },
+    "set": {
+      "readings": {
+        "Epistle": "Galatians 2:16-21"
+      }
+    }
+  },
+  "2027-11-14": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Epistle": "Acts 8:26-39"
+      }
+    },
+    "set": {
+      "readings": {
+        "Epistle": "Ephesians 5:8b-19"
+      }
+    }
+  },
+  "2027-11-21": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Gospel": "Luke 10:38-42; 11:27-28"
+      }
+    },
+    "set": {
+      "readings": {
+        "Gospel": "Luke 12:16-21"
+      }
+    }
+  },
+  "2027-11-28": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "readings": {
+        "Epistle": "Colossians 1:12-18",
+        "Gospel": "Luke 18:18-27"
+      }
+    },
+    "set": {
+      "readings": {
+        "Epistle": "Ephesians 6:10-17",
+        "Gospel": "Luke 18:18-28"
+      }
+    }
+  },
+  "2027-12-12": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "title": "Father Spyridon the Wonderworker",
+      "also": [
+        "Sunday of the Holy Ancestors"
+      ],
+      "readings": {
+        "Epistle": "Ephesians 5:8-19"
+      }
+    },
+    "set": {
+      "title": "Sunday of the Holy Ancestors",
+      "also": [
+        "Father Spyridon the Wonderworker"
+      ],
+      "readings": {
+        "Epistle": "Colossians 3:4-12"
+      }
+    }
+  },
+  "2027-12-26": {
+    "source": "Diocese of Newton, Synopsis of 2027 Sunday Liturgical Cycle",
+    "was": {
+      "title": "Synaxis of the Mother of God; Hieromartyr Euthymios",
+      "also": [
+        "Sunday after the Nativity (Joseph, David and James)"
+      ]
+    },
+    "set": {
+      "title": "Sunday after the Nativity (Joseph, David and James)",
+      "also": [
+        "Synaxis of the Mother of God; Hieromartyr Euthymios"
+      ]
+    }
+  }
+}
