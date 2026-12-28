@@ -1,0 +1,293 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "astro-docs": {
+      "type": "remote",
+      "url": "https://mcp.docs.astro.build/mcp",
+      "enabled": true
+    },
+    "blender-mcp": {
+      "type": "local",
+      "command": [
+        "uvx",
+        "blender-mcp"
+      ],
+      "environment": {
+        "BLENDER_HOST": "localhost",
+        "BLENDER_PORT": "9876"
+      },
+      "enabled": true
+    },
+    "cloudflare-api": {
+      "type": "remote",
+      "url": "https://mcp.cloudflare.com/mcp",
+      "enabled": true
+    },
+    "cloudflare-docs": {
+      "type": "remote",
+      "url": "https://docs.mcp.cloudflare.com/mcp",
+      "enabled": true
+    },
+    "cloudflare-bindings": {
+      "type": "remote",
+      "url": "https://bindings.mcp.cloudflare.com/mcp",
+      "enabled": true
+    },
+    "cloudflare-builds": {
+      "type": "remote",
+      "url": "https://builds.mcp.cloudflare.com/mcp",
+      "enabled": true
+    },
+    "cloudflare-observability": {
+      "type": "remote",
+      "url": "https://observability.mcp.cloudflare.com/mcp",
+      "enabled": true
+    },
+    "context7": {
+      "type": "remote",
+      "url": "https://mcp.context7.com/mcp",
+      "enabled": true,
+      "oauth": false,
+      "headers": {
+        "CONTEXT7_API_KEY": "{env:CONTEXT7_API_KEY}"
+      }
+    },
+    "dxl-mcp-proxy": {
+      "type": "remote",
+      "url": "http://gordon-p920.tailc64f8c.ts.net:8765/mcp",
+      "enabled": true,
+      "oauth": false,
+      "headers": {
+        "Authorization": "Bearer {env:DXL_BEARER_TOKEN}"
+      }
+    },
+    "exa": {
+      "type": "remote",
+      "url": "https://mcp.exa.ai/mcp",
+      "enabled": true,
+      "headers": {
+        "x-api-key": "{env:EXA_API_KEY}"
+      }
+    },
+    "glitchtip": {
+      "type": "remote",
+      "url": "https://glitchtip.tailc64f8c.ts.net/mcp",
+      "enabled": true
+    },
+    "graft": {
+      "type": "local",
+      "command": [
+        "graft",
+        "mcp"
+      ],
+      "enabled": true
+    },
+    "mermaid": {
+      "type": "local",
+      "command": [
+        "cmd",
+        "/c",
+        "npx",
+        "-y",
+        "mcp-mermaid@0.4.1"
+      ],
+      "environment": {
+        "npm_config_ignore_scripts": "true"
+      },
+      "enabled": true
+    },
+    "pyspy-mcp": {
+      "type": "local",
+      "command": [
+        "pyspy-mcp"
+      ],
+      "enabled": true
+    },
+    "rea": {
+      "type": "local",
+      "command": [
+        "cmd",
+        "/c",
+        "npx",
+        "-y",
+        "rea-agents@6.5.0",
+        "mcp"
+      ],
+      "enabled": true
+    },
+    "stripe-mcp": {
+      "type": "remote",
+      "url": "https://mcp.stripe.com",
+      "enabled": true,
+      "oauth": false,
+      "headers": {
+        "Authorization": "Bearer {env:STRIPE_RESTRICTED_KEY}"
+      }
+    },
+    "time-mcp": {
+      "type": "local",
+      "command": [
+        "cmd",
+        "/c",
+        "npx",
+        "-y",
+        "time-mcp"
+      ],
+      "enabled": true
+    },
+    "traks": {
+      "type": "remote",
+      "url": "https://analytics.deusexlabs.com/api/mcp",
+      "enabled": true,
+      "oauth": false,
+      "headers": {
+        "Authorization": "Bearer {env:DXL_TRAKS_TOKEN}"
+      }
+    },
+    "webcam-mcp": {
+      "type": "remote",
+      "url": "http://localhost:8000/sse",
+      "enabled": true
+    }
+  },
+  "permission": {
+    "rea_compare_web_captures": "deny",
+    "rea_evaluate_reconstruction_coverage": "deny",
+    "rea_compare_process_captures": "deny",
+    "skill": {
+      "*": "deny",
+      "accessibility": "allow",
+      "adversarial-reviewer": "allow",
+      "adversarial-verify": "allow",
+      "agent-dispatch-packet": "allow",
+      "agent-pr-validator": "allow",
+      "agents-sdk": "allow",
+      "archify": "allow",
+      "asd-ste100": "allow",
+      "autonomous-finish-loop": "allow",
+      "banner-design": "allow",
+      "behavior-contract-harness": "allow",
+      "best-practices": "allow",
+      "blender-addon-engineer": "allow",
+      "brainstorming": "allow",
+      "brand": "allow",
+      "brand-guidelines": "allow",
+      "building-ai-agent-on-cloudflare": "allow",
+      "building-mcp-server-on-cloudflare": "allow",
+      "checkout-implementation": "allow",
+      "cloudflare": "allow",
+      "contributor-evidence-gate": "allow",
+      "core-web-vitals": "allow",
+      "crawl4ai": "allow",
+      "create-react-native-library": "allow",
+      "customer-portal-setup": "allow",
+      "deep-research-specialist": "allow",
+      "design": "allow",
+      "design-system": "allow",
+      "design-taste-frontend": "allow",
+      "diataxis-documentation": "allow",
+      "dispatching-parallel-agents": "allow",
+      "durable-objects": "allow",
+      "email-dunning-setup": "allow",
+      "executing-plans": "allow",
+      "external-workflow-adapter": "allow",
+      "fable-session-skill-miner": "allow",
+      "finishing-a-development-branch": "allow",
+      "hundred-million-offers": "allow",
+      "improve-retention": "allow",
+      "instruction-drift-control": "allow",
+      "investigate-before-fix": "allow",
+      "live-state-truth": "allow",
+      "llm-production-review": "allow",
+      "long-run-continuity": "allow",
+      "memory-hygiene": "allow",
+      "mermaid-diagrams": "allow",
+      "mom-test": "allow",
+      "one-slice-worker-cycle": "allow",
+      "orphaned-wip-adopter": "allow",
+      "peer-review-packet": "allow",
+      "performance": "allow",
+      "phase-aware-engineering-ladder": "allow",
+      "plan-gate": "allow",
+      "ponytail-gate": "allow",
+      "radar-fraud-rules": "allow",
+      "react-native-best-practices": "allow",
+      "react-native-brownfield-migration": "allow",
+      "react-native-tv-best-practices": "allow",
+      "react-navigation": "allow",
+      "receiving-code-review": "allow",
+      "requesting-code-review": "allow",
+      "reverse-engineer-anything": "allow",
+      "review-verifier": "allow",
+      "rewrite-fidelity": "allow",
+      "rust-engineer": "allow",
+      "rust-skills": "allow",
+      "ruthless-editor": "allow",
+      "sandbox-sdk": "allow",
+      "scope-fence": "allow",
+      "seo": "allow",
+      "slap-fight": "allow",
+      "slides": "allow",
+      "steve-jobs-design-review": "allow",
+      "stripe-billing-context": "allow",
+      "stripe-connect": "allow",
+      "stripe-integration-review": "allow",
+      "stripe-router": "allow",
+      "stripe-security-audit": "allow",
+      "subagent-driven-development": "allow",
+      "systematic-debugging": "allow",
+      "task-relative-test-gate": "allow",
+      "technical-documentation": "allow",
+      "test-driven-development": "allow",
+      "two-critic-review-loop": "allow",
+      "ui-styling": "allow",
+      "ui-ux-pro-max": "allow",
+      "upgrading-react-native": "allow",
+      "usage-based-billing": "allow",
+      "using-git-worktrees": "allow",
+      "verification-before-completion": "allow",
+      "web-perf": "allow",
+      "web-quality-audit": "allow",
+      "webhook-implementation": "allow",
+      "webhook-reliability": "allow",
+      "wikiwright": "allow",
+      "workers-best-practices": "allow",
+      "wrangler": "allow",
+      "writing-plans": "allow",
+      "writing-skills": "allow"
+    }
+  },
+  "agent": {
+    "build": {
+      "permission": {
+        "skill": {
+          "*": "allow"
+        }
+      }
+    },
+    "plan": {
+      "permission": {
+        "skill": {
+          "*": "allow"
+        }
+      }
+    },
+    "general": {
+      "permission": {
+        "skill": {
+          "*": "allow"
+        }
+      }
+    },
+    "explore": {
+      "permission": {
+        "skill": {
+          "*": "allow"
+        }
+      }
+    }
+  },
+  "experimental": {
+    "todo": true
+  }
+}
