@@ -1,0 +1,401 @@
+{
+ "source": "Hymns: Melkite hymnal. Entrance hymns and the dates each hymn is sung: The Divine and Holy Liturgy, 2009",
+ "resurrection": [
+  "After the stone was sealed by the Jews, and while the soldiers were watching Your spotless body, You rose, O Savior on the third day, bestowing life to the world. Therefore, the heavenly powers cried out to You O Giver of Life: Glory to Your Resurrection O Christ, glory to Your Kingdom, glory to Your Economy O You who alone are the Lover of mankind.",
+  "When you descended to Death, O Immortal Life, You put Hades to death by the splendor of Your Divinity, and when You raised the dead from below the earth, all the Heavenly Powers cried out to You: O Giver of Life, Christ our God, glory to You!",
+  "Let all in Heaven rejoice and all on earth be glad, for the Lord has exerted power with His arm, by death He has trampled upon Death, and has become the first-born from the dead. He has deliver’d us from the bosom of Hades and has granted to the world great mercy.",
+  "The women disciples of the Lord, having learned from the angel the joyful announcement of the resurrection, and having rejected the ancestral sentence proudly told the Apostles: Death is despoiled Christ God is risen, bestowing to the world great mercy.",
+  "Let us, O faithful, praise and worship the Word, coeternal with the Father and the Spirit, born of the Virgin for our salvation, for He was pleased to be lifted in the flesh upon the Cross and to endure death and to raise the dead by His glorious Resurrection.",
+  "The angelic Powers were around Your tomb, and the guards became as dead; and Mary stood at the tomb seeking Your spotless body; then You despoiled Hades without being tried by it, and You met the Virgin, O Bestower of Life. O Lord who rose from the dead, glory to You.",
+  "You destroyed Death by Your Cross, You opened Paradise to the thief. You changed the weeping of the Myrrh-bearers, and commanded Your Apostles to proclaim that You, O Christ God have risen granting to the world great mercy.",
+  "You descended from on high, O Compassionate One; and consented to burial for three days that You might free us from suffering. O Lord, our life and our resurrection, glory to You."
+ ],
+ "hymns": {
+  "nativity-theotokos": {
+   "name": "the Nativity of the Theotokos",
+   "troparion": {"tone": 4, "text": "Your Nativity, O Mother of God, heralded joy to the whole universe, for from you rose the Sun of Justice Christ our God, taking away the curse, He imparted the blessings, and by abolishing Death, He gave us everlasting Life."},
+   "kondakion": {"tone": 4, "text": "Through your holy birth, O Immaculate One, Joachim and Ann were delivered from the shame of childlessness, and Adam and Eve from the corruption of death. Your people redeemed from the debt of their sins celebrate your birth crying out to you: the barren one gives birth to the Mother of God, the Sustainer of our life."},
+   "hirmos": {"tone": 8, "text": "Mothers cannot be virgins, nor virgins mothers and yet in you, O Mother of God, both virginity and motherhood were planned and fulfilled. Wherefore all the peoples of the earth unceasingly we extol you."},
+   "kinonikon": {"tone": 8, "text": "I will take the chalice of salvation, and call upon the name of the Lord. Alleluia."}
+  },
+  "cross": {
+   "name": "the Holy Cross",
+   "troparion": {"tone": 1, "text": "O Lord, save Your people and bless Your inheritance. Grant vict’ry to our country over its enemies, and preserve Your community by the power of Your Cross."},
+   "kondakion": {"tone": 2, "text": "O Christ our God who chose by Your free volition to be elevated upon the Holy Cross, grant Your mercies to Your new people who are called by Your name, in Your power gladden the hearts of our Public Authorities, strengthen them in ev’ry good deed so that Your true alliance may be for them a weapon of peace and a standard of victory."},
+   "hirmos": {"tone": 8, "text": "O Mother of God, you became a Mystical Paradise, when without tilling you brought forth Christ our God, by Whom the life-giving Tree of the Cross was planted on earth. Therefore seeing Him on the Cross, we adore Him and we magnify you."},
+   "kinonikon": {"text": "Let the light of Your countenance shine upon us, O Lord. Alleluia."},
+   "entrance": {"verse": "Extol the Lord our God and worship at His footstool for He is holy.", "text": "O Son of God who were crucified in the flesh, save us who sing to You: Alleluia."}
+  },
+  "chrysostom": {
+   "name": "St. John Chrysostom",
+   "troparion": {"tone": 8, "text": "The grace that shines forth from your mouth like a torch has enlightened the universe, bestowed treasures of generosity upon the world, and shone us the eminence of humility. While you teach us by your words, Father John Chrysostom, pray to the Word, Christ our God, that He may save our souls."}
+  },
+  "entrance-theotokos": {
+   "name": "the Entrance of the Theotokos into the Temple",
+   "troparion": {"tone": 4, "text": "Today is the prelude of the benevolence of God, and the announcement of the salvation of men. In the Temple of God the Virgin is seen openly, foretelling to all the coming of Christ. Wherefore let us cry to her in a loud voice: Hail! O fulfillment of the Creator’s Plan."},
+   "kondakion": {"tone": 2, "text": "The most pure Temple of our Holy Savior, and the most precious and bright Bridal Chamber, the Virgin sacred treasury of the glory of God openly appears today in the Temple of the Lord, bringing with her the grace of the Most Holy Spirit. Wherefore the angels of God are singing: This is the heavenly Tabernacle."},
+   "hirmos": {"tone": 4, "text": "The angels were stunned as they saw the Virgin coming in: how has she entered in glory into the Holy of Holies. O Mother of God, you are the living Ark of God: No profane hand may touch you, but the lips of the faithful will never cease to sing your praise, repeating with joy the angel’s words: O Pure Virgin, you are indeed raised above all creatures."}
+  },
+  "nicholas": {
+   "name": "St. Nicholas of Myra",
+   "troparion": {"tone": 4, "text": "O Father and Hierarch Nicholas the holiness of your life has set you before your flock as a rule of faith, an example of meekness and a teacher of self-restraint. Wherefore you acquired greatness through humility and spiritual wealth through poverty. Pray to Christ God that He may save our souls."}
+  },
+  "st-ann-maternity": {
+   "name": "the Maternity of St. Ann",
+   "troparion": {"tone": 4, "text": "Today the bonds of barrenness are loosed: God has heard the prayers of Joachim and Ann, and has promised against all hope the birth of the Maiden of God, from whom the Infinite Himself is to be born as a man, He who had ordered the Angel to cry out to her: Hail! O Full of Grace, the Lord is with you!"},
+   "kondakion": {"tone": 3, "text": "Today the whole world celebrates the conception of Ann provided by God Himself, for Ann has borne the Pure One who will give birth to the Word of God in a manner that is beyond all telling."},
+   "kinonikon": {"tone": 5, "text": "Rejoice in the Lord O you righteous. Praise befits, praise befits the upright. Alleluia."}
+  },
+  "pre-nativity": {
+   "name": "the Preparation of the Nativity of our Lord",
+   "kondakion": {"tone": 2, "text": "Today the Virgin is on her way to the cave where she will give birth to the Eternal Word of God in an ineffable manner. Rejoice therefore, O Universe when you hear this news, and glorify with the angels and the shepherds, Him who shall appear as a new Child being God from all eternity."}
+  },
+  "nativity": {
+   "name": "the Nativity of our Lord",
+   "troparion": {"tone": 4, "text": "Your Nativity, O Christ our God, has shed the light of knowledge upon the world. Through it those who had been star-worshippers learned through a Star to worship You, O Sun of Justice, and recognize in You the one who rises from on high, O Lord, glory to You!"},
+   "kondakion": {"tone": 3, "text": "Today the Virgin gives birth to the Transcendent in Essence, and the earth presents a cave to the Inaccessible. The angels with the shepherds sing His glory, and the Wise Men with the Star travel on their way, for to us is born a New Child, who is God from all eternity."},
+   "hirmos": {"tone": 1, "text": "Magnify, O my soul, the Virgin more glorious than the heavenly Powers. Behold a strange and wonderful Mystery: the cave is Heaven, the Virgin a Cherubic throne, the manger a noble place where reposes Christ the Uncontainable God. Let us praise and magnify Him!"},
+   "kinonikon": {"text": "The Lord has sent Redemption to His people. Alleluia."},
+   "entrance": {"verse": "From the womb before the morning star I begot You. The Lord has sworn and will not change His mind: “You are a priest forever, according to the order of Melchizedek.”", "text": "O Son of God, who were born from the Virgin, save us who sing to You: Alleluia."}
+  },
+  "joseph": {
+   "name": "St. Joseph",
+   "troparion": {"text": "O Joseph proclaim to David the ancestor of Christ the great miracles you have witnessed: You have seen the Virgin with Child, given praise with the shepherds and adored with the Wise Men, and the angel of the Lord has appeared to you. Intercede with Christ God that He may save our souls."}
+  },
+  "circumcision": {
+   "name": "the Circumcision of our Lord",
+   "troparion": {"tone": 1, "text": "O Merciful Lord who, being God, assumed our human nature without undergoing change, You fulfilled the Law, by accepting to be circumcised in the flesh, so as to put an end to prefigurations, and remove the veil of our passions. Glory to Your goodness O Word, glory to Your compassion, glory to Your ineffable condescension."},
+   "kondakion": {"tone": 3, "text": "Today the Lord of all endures circumcision, circumcising the sins of men, for He is good and Merciful, and He grants today salvation to the whole world, while Basil the High Priest of the Creator, Christ’s Mystic and shining star rejoices now in Heaven."},
+   "entrance": {"verse": "Come let us worship Christ and bow down before Him.", "text": "O Son of God who were circumcised in the flesh, save us who sing to You: Alleluia."}
+  },
+  "basil": {
+   "name": "St. Basil",
+   "troparion": {"tone": 1, "text": "Your voice has sounded all over the earth, that accepted your preaching. You gave a divine explanation of doctrine, and made clear the nature of creatures, and set a rule of life for men. Holy Father and kingly priest, intercede with Christ God to grant us great mercy."}
+  },
+  "pre-theophany": {
+   "name": "the Preparation of Theophany",
+   "kondakion": {"tone": 3, "text": "Today the Lord Christ has appeared in the Jordan’s waters, and He has cried out to John: Fear not of baptizing me, for by my own will I have indeed come to save Adam, the first created man."}
+  },
+  "theophany": {
+   "name": "the Theophany of our Lord",
+   "troparion": {"tone": 1, "text": "At Your Baptism in the Jordan, O Lord, the worship of the Trinity was revealed: For the Father’s voice bore witness to You by calling You His Beloved Son, and the Spirit in the form of a dove confirmed the truth of these words. O Christ God who have appeared to us, and enlightened the world, glory to You."},
+   "kondakion": {"tone": 2, "text": "Today You have appeared, O Lord, to the universe, and Your light, O Christ our God, has been impressed upon us who sing to You with full knowledge: You came and appeared, O Inaccessible Light."},
+   "hirmos": {"tone": 6, "text": "O my soul, magnify the Higher in honor and glory than the heavenly Powers. All tongues are at a loss to praise you properly, and ev’ry intelligence even supernatural is rapt in wonder when it comes to honor you, O Mother of God. But in your graciousness accept our faith, knowing our holy longing. Intercessor of Christians, we extol you."},
+   "kinonikon": {"tone": 5, "text": "The grace of God our Savior has appeared to all men. Alleluia."},
+   "entrance": {"verse": "Blessed is He who comes in the name of the Lord. The Lord is God and He has appeared to us.", "text": "O Son of God who were baptized by John in the Jordan river, save us who sing to You: Alleluia."}
+  },
+  "gregory": {
+   "name": "St. Gregory the Theologian",
+   "troparion": {"text": "The sweet melody of your theological teaching has overcome the noisy blast of orators, for God has granted you the power of penetrating spiritual depths, and the gift of brilliant literary talent. Gregory, our Father, intercede with Christ God that He may save our souls."}
+  },
+  "presentation": {
+   "name": "the Presentation of our Lord",
+   "troparion": {"tone": 1, "text": "Hail, O Full of grace, Virgin and Mother of God, from you has arisen the Sun of Justice, Christ our God, enlightening those who dwell in darkness. You too, O just Elder Simeon, rejoice for you carried in your arms the Redeemer of our souls, who grants us resurrection."},
+   "kondakion": {"tone": 1, "text": "O Christ our God who, through Your birth have sanctified the virginal womb and have blessed the arms of Simeon, You have come today to save us. When wars prevail keep Your people in peace and strengthen our Public Authorities in ev’ry good deed, for You alone are the Lover of mankind."},
+   "hirmos": {"tone": 3, "text": "O Mother of our God, Hope and strength of all Christians, watch over those who place their hope in you, O most Pure. Let us, O Faithful, glorify the First-Born, the Eternal Word of God, born of the Virgin All-Pure, for we have seen beyond the shadow and the letter of the Law, a sign of Christ in these words: “Ev’ry male opening the womb shall be called Holy to the Lord.”"},
+   "kinonikon": {"text": "I will take the chalice of salvation, and call upon the name of the Lord. Alleluia. Alleluia. Alleluia."},
+   "entrance": {"verse": "The Lord has made His salvation known; He has revealed His justice for all nations to see.", "text": "O Son of God who were carried in the arms of Simeon the Just, save us who sing to You: Alleluia."}
+  },
+  "annunciation": {
+   "name": "the Annunciation",
+   "troparion": {"tone": 4, "text": "Today is the beginning of our salvation and the revelation of the Mystery that was planned from all eternity: the Son of God becomes the Son of the Virgin, and Gabriel announces this grace. Let us join him in crying out to the Mother of God: Hail, O Full of Grace, the Lord is with you."},
+   "hirmos": {"tone": 4, "text": "O earth proclaim the glad tidings of a great joy, and you heavens sing a hymn of praise to the glory of God. No profane hand may touch the living Ark of God, but the lips of the faithful will never cease to sing your praise, repeating with joy the angel’s words: Hail, O Full of Grace, the Lord is with you."},
+   "kinonikon": {"tone": 5, "text": "The Lord has chosen Zion He prefers her for His dwelling place. Alleluia."},
+   "entrance": {"verse": "Proclaim from day to day the salvation of our Lord.", "text": "O Son of God who were incarnate from the Virgin, save us who sing to You: Alleluia."}
+  },
+  "george": {
+   "name": "St. George",
+   "troparion": {"tone": 7, "text": "Since you are a Deliverer of captives, and a defender of the poor, and a physician of the sick, and a protector of the kings, O great among the martyrs and victorious George, intercede with Christ God that He may save our souls."}
+  },
+  "jude": {
+   "name": "St. Jude",
+   "troparion": {"tone": 1, "text": "O holy Jude, we offer you a hymn of praise, seeing that you are a kin of the Lord, a courageous martyr triumphant over error, and a keeper of the faith. Wherefore, celebrating your holy memory today, we obtain by your prayers the remission of our sins."}
+  },
+  "baptist": {
+   "name": "St. John the Baptizer",
+   "troparion": {"tone": 4, "text": "O Prophet and Forerunner of the coming of Christ, in spite of our eagerness to render you due honor, we fall short when singing your praise. Your glorious birth saved your mother from the shame of barrenness, returned to your father the power of speech, and proclaimed to the world the Incarnation of the Son of God."}
+  },
+  "elias": {
+   "name": "St. Elias",
+   "troparion": {"tone": 4, "text": "The glorious Elias, the Angel in body, the Pillar of the prophets and second Forerunner of Christ’s advent, by sending grace from on high upon Elisha, dispels diseases, purifies lepers, and overflows with healings for those who honor him."}
+  },
+  "st-ann": {
+   "name": "St. Ann",
+   "troparion": {"tone": 4, "text": "O divinely wise Ann, you carried in your womb the pure Mother of God, who gave birth to the Life. Wherefore, you now have been carried up joyfully to the inheritance of Heaven, to the abode of those who rejoice in glory. O blessed One, obtain the forgiveness of sins, for those who honor you with fervor."}
+  },
+  "transfiguration": {
+   "name": "the Transfiguration",
+   "troparion": {"tone": 7, "text": "You were transfigured on the Mountain, O Christ God, showing Your Disciples as much of Your glory as they could hold. Let Your eternal light shine also upon us sinners, through the prayers of the Mother of God, O Giver of Light, glory to You."},
+   "kondakion": {"tone": 7, "text": "On the Mountain You were transfigured, O Christ our God, and Your Disciples saw as much of Your glory as they could hold, so that when they should see You crucified, they would know that You suffer willingly, and would proclaim to the world that You are verily the Splendor of the Father."},
+   "hirmos": {"tone": 4, "text": "You gave birth without stain, for it was God incarnate in the flesh who came forth from your womb. He was seen on earth and conversed with men. Wherefore, O Mother of God, we all exalt you."},
+   "kinonikon": {"tone": 8, "text": "We shall walk forever in the light of the glory, the glory of Your countenance, O Lord. Alleluia."},
+   "entrance": {"verse": "Tabor and Hermon rejoice in Your name.", "text": "O Son of God, who were transfigured on Mount Tabor, save us who sing to You: Alleluia."}
+  },
+  "dormition": {
+   "name": "the Dormition of the Theotokos",
+   "troparion": {"tone": 1, "text": "In giving birth you have preserved your virginity and in falling asleep you did not forsake the world, O Mother of God. You have passed to life being the Mother of Life. Through your intercession, save our souls from death."},
+   "kondakion": {"tone": 2, "text": "Neither death nor the tomb could hold the Mother of God, our watchful Protectress and our unfailing hope. Since she is the Mother of Life, Christ who dwelt in her ever-virginal womb lifted her up to the eternal life."},
+   "hirmos": {"tone": 1, "text": "All human generations bless you, O Mother of God. The laws of Nature were overcome in you, O Pure Virgin: For your birth-giving left you a virgin, and your death became the herald of your life. O you who remained virgin after giving birth, and alive after having died. O Mother of God, deign always to save your inheritance."}
+  },
+  "publican": {
+   "name": "the Sunday of the Publican and the Pharisee",
+   "kondakion": {"tone": 3, "text": "Let us shun the boastful words of the Pharisee, and learn from the Publican humility with sighing; let us cry out to our Savior: have mercy on us, You who alone are Merciful."}
+  },
+  "prodigal": {
+   "name": "the Sunday of the Prodigal Son",
+   "kondakion": {"tone": 3, "text": "In my foolish wretchedness I ran away from Your glory, and I squandered wickedly the riches You have given me. And so now, like the Prodigal Son, I cry out to You: I have sinned in Your sight, Merciful Father, receive me now that I repent and make me as one of Your hired servants."}
+  },
+  "meatfare": {
+   "name": "Meatfare Sunday",
+   "kondakion": {"tone": 1, "text": "When You shall come down, O God, upon earth in Your glory, ev’ry creature shall tremble before You. A river of fire shall flow before Your judgment seat, the books shall be opened and all secrets revealed. On that day, O righteous Judge, deliver me from the unquenchable fire, and make me worthy to stand at Your right hand."}
+  },
+  "cheesefare": {
+   "name": "Cheesefare Sunday",
+   "kondakion": {"tone": 6, "text": "O You who guide men towards wisdom, and give them intelligence and understanding, Instructor of the ignorant and helper of the poor, strengthen and enlighten my heart, O Lord, give me word, O Word of the Father, for behold I will not refrain my lips from crying out to You: O Merciful One, have mercy on me who have fallen."}
+  },
+  "lent-1": {
+   "name": "the First Sunday of Great Lent",
+   "troparion": {"tone": 2, "text": "Before Your most pure Image we bow in worship, O Good Lord, begging forgiveness of our sins, O Christ God: because You chose of Your own free will to ascend upon the cross in the flesh in order to deliver from the enemy’s bondage those You had created. For this reason we cry out to You in thanksgiving: You have filled all things with joy, O our Savior, when You came to save the world."}
+  },
+  "lent-2": {
+   "name": "the Second Sunday of Great Lent",
+   "troparion": {"tone": 2, "text": "O victorious witnesses of the Lord, blessed is the earth fertilized by your blood and holy are the heavenly places that opened to your souls. You have vanquished the enemy in the stadium, and proclaimed Christ with courage. We beg you to intercede with Him who is all-Good, that He may save our souls."}
+  },
+  "lent-4": {
+   "name": "the Fourth Sunday of Great Lent",
+   "troparion": {"tone": 8, "text": "Your abundant tears made the wilderness sprout and bloom, and your deep sighings made your labor fruitful a hundredfold. You became a star shining over the world with miracles, Holy Father John, pray to Christ God that He may save our souls."}
+  },
+  "lent-5": {
+   "name": "the Fifth Sunday of Great Lent",
+   "troparion": {"tone": 8, "text": "In you O Mother Mary, was restored the likeness of God, for you carried your cross and followed Christ, you taught by your deeds how to spurn the body, for it passes away, and how to value the soul for it is immortal. Wherefore, your soul is forever in happiness with the angels."}
+  },
+  "triumphant": {
+   "name": "the Theotokos",
+   "kondakion": {"text": "Triumphant Leader, to you belongs our prize of victory! And since you saved us from adversity we offer you our thanks: we are your people, O Mother of God! So, as you have that invincible power, continue to deliver us from danger that we may cry out to you: Hail, O Virgin and Bride ever pure!"}
+  },
+  "lazarus": {
+   "name": "Lazarus Saturday",
+   "troparion": {"tone": 1, "text": "O Christ God, when You raised Lazarus from the dead before the time of Your Passion, You confirmed the future resurrection of all. We too, like the children of old, carry before You the symbols of victory, and cry out to You, O Conqueror of Death: Hosanna in the highest, blessed is He who comes in the name of the Lord."},
+   "kondakion": {"tone": 4, "text": "Christ, the Joy of all, Truth, Light, Life and Resurrection of the world, appeared to men on earth, in His great generosity, becoming a sign of resurrection, and granting Divine forgiveness to all."},
+   "hirmos": {"tone": 8, "text": "Come, you nations of the world, let us honor with hymns of glory the pure Mother of God, who carried divine fire in her womb, and yet was not burned. Let us magnify her with constant hymns of praise."},
+   "kinonikon": {"tone": 5, "text": "From the mouths of infants and babes You have prepared a hymn. Alleluia."},
+   "entrance": {"verse": "Come let us worship Christ and bow down before Him.", "text": "O Son of God who are risen from the dead, save us who sing to You: Alleluia."}
+  },
+  "palm": {
+   "name": "Palm Sunday",
+   "troparion": {"tone": 4, "text": "We have been buried with You in Baptism O Christ our God, and we merited eternal life through Your Resurrection. Wherefore we cry out to You singing a hymn of praise: Hosanna in the highest, blessed is He who comes in the name of the Lord."},
+   "kondakion": {"tone": 6, "text": "O Christ God enthroned in Heaven and on earth riding upon a colt. You have accepted the praise of the angels and the hymns of the children who were crying out to You: Blessed are You who come to restore Adam."},
+   "hirmos": {"tone": 4, "text": "The Lord is God and He has appeared to us. Let us celebrate and rejoice. Come, let us glorify Christ, and with palms and branches sing to Him canticles of praise: Blessed is He who comes in the name of the Lord, our Savior."},
+   "kinonikon": {"tone": 8, "text": "Blessed is He who comes in the name of the Lord, in the name of the Lord. Alleluia."},
+   "entrance": {"verse": "Blessed is He who comes in the name of the Lord; the Lord is God and He has appeared to us.", "text": "O Son of God who entered Jerusalem in great glory, save us who sing to You: Alleluia."}
+  },
+  "pascha": {
+   "name": "Pascha",
+   "troparion": {"tone": 5, "text": "Christ is risen from the dead and by His death He has trampled upon Death, and has given life to those who were in the tombs."},
+   "kondakion": {"tone": 2, "text": "Though You went down in the tomb, O immortal One, You overthrew the power of Hades and rose victorious, O Christ God, You greeted the ointment bearing women, saying: Rejoice! You gave peace to Your apostles, and to those who had fallen, resurrection."},
+   "hirmos": {"tone": 1, "text": "The angel cried out to the one who is full of grace: Hail, O immaculate virgin! Hail! again: for your Son is risen from the tomb on the third day. Shine, shine, O new Jerusalem! For the glory of the Lord has shone upon You. Rejoice and be glad, O Sion, and you, O pure one, O Mother of God, exult in the resurrection of your Son."},
+   "kinonikon": {"tone": 1, "text": "Receive the body, the body of Christ, and drink from the Fountain of immortality. Alleluia."},
+   "entrance": {"verse": "In your assemblies bless the Lord. From the springs of Israel.", "text": "O Son of God who are risen from the dead, save us who sing to You: Alleluia."}
+  },
+  "thomas": {
+   "name": "Thomas Sunday",
+   "troparion": {"tone": 1, "text": "While the tomb was sealed You shone forth from it, O Christ our Life, and while the doors remained closed, You stood among Your Disciples, O Resurrection of all, and through them You restored a new spirit in us according to Your great Mercy."},
+   "hirmos": {"tone": 5, "text": "O shining light, O Mother of God, honorable without compare, you are higher in dignity than any other creature. We magnify you with hymns."},
+   "kinonikon": {"tone": 8, "text": "Exalt the Lord, O Jerusalem, praise your God, O Sion. Alleluia."},
+   "entrance": {"verse": "Praise the Lord, O Jerusalem. Give glory to your God, O Zion.", "text": "O Son of God who joined the Disciples while the doors were closed, save us who sing to You: Alleluia."}
+  },
+  "mid-pentecost": {
+   "name": "Mid-Pentecost",
+   "troparion": {"tone": 8, "text": "At the middle point of this festive season, give my thirsty soul to drink from the waters of true worship, for You called out to all men: Whoever is thirsty let him come to me and drink. O Christ God Fountain of Life, glory to You."}
+  },
+  "ascension": {
+   "name": "the Ascension",
+   "troparion": {"tone": 4, "text": "You ascended in glory, O Christ our God, and gladdened Your Disciples by the promise of the Holy Spirit. Through Your blessing they were confirmed in their belief that You are the Son of God, the Redeemer of the world."},
+   "kondakion": {"tone": 6, "text": "After fulfilling for us Your Plan of Redemption and joining the things of earth with those of Heaven. You gloriously ascended, O Christ our God, without abandoning us, but remained with us for ever, and proclaimed to those who love You: Behold I am with You, no one has power against You."},
+   "hirmos": {"tone": 5, "text": "O you who have given birth in time to the One whom no limit of time can hold, you thus have become the Mother of God in a manner beyond understanding and beyond words. We the faithful magnify you in one mind."},
+   "kinonikon": {"tone": 8, "text": "God ascended with a shout of joy, with a shout of joy, the Lord ascended with a blast of trumpet. Alleluia."},
+   "entrance": {"verse": "God ascended amid shouts of joy; the Lord, amid trumpet blasts.", "text": "O Son of God who ascended in glory to heavens, save us who sing to You: Alleluia."}
+  },
+  "pentecost": {
+   "name": "Pentecost",
+   "troparion": {"tone": 8, "text": "Blessed are You, O Christ our God, who have filled the Fishermen with wisdom by sending down the Holy Spirit upon them, and Who through them have caught in Your net the whole world, O Lover of mankind, glory to You."},
+   "kondakion": {"tone": 8, "text": "When the Most High came down and confused the tongues, He divided the nations, but when He distributed the tongues of fire, He called all men to unity. Wherefore, we glorify the Holy Spirit, with one accord."},
+   "hirmos": {"tone": 7, "text": "You conceived in virginity, lending a body to the Word, the Creator of all, O Virgin Mother, O Theotokos, Receptacle of the uncontainable God. Abode of your limitless Maker, we magnify you."},
+   "hirmos2": {"tone": 4, "text": "Hail! O Queen, glory of virgins and mothers, for your praise is beyond the eloquence of the most cultured tongues, and ev’ry mind is amazed at your birth-giving, wherefore, we magnify you in one accord."},
+   "kinonikon": {"tone": 8, "text": "Your good Spirit, Your good Spirit shall guide me, on level ground. Alleluia."},
+   "entrance": {"verse": "Ascend O Lord in Your might; we sing and give praise to Your power.", "text": "O Good Consoler, save us who sing to You: Alleluia."}
+  },
+  "all-saints": {
+   "name": "All Saints",
+   "troparion": {"tone": 4, "text": "O Christ God, Your Church clothed with the blood of Your Martyrs all over the world, as with purple and fine linen, cries out to You: send Your mercy upon Your people, grant peace to Your fold and extend Your great compassion upon our souls."}
+  },
+  "never-failing": {
+   "name": "the Theotokos",
+   "kondakion": {"text": "O Never-Failing Protectress of Christians and their ever-present intercessor before the Creator, despise not the petitions of us sinners, but in your goodness extend your help to us who call upon you with confidence. Hasten, O Theotokos, to intercede for us, for you have always protected those who honor you."}
+  }
+ },
+ "schedule": [
+  {"slot": "entrance", "from": -8, "hymn": "lazarus"},
+  {"slot": "entrance", "from": -7, "hymn": "palm"},
+  {"slot": "entrance", "from": 7, "to": 13, "hymn": "thomas"},
+  {"slot": "entrance", "from": 0, "to": 38, "hymn": "pascha"},
+  {"slot": "entrance", "from": 39, "to": 47, "hymn": "ascension"},
+  {"slot": "entrance", "from": 49, "to": 55, "hymn": "pentecost"},
+  {"slot": "entrance", "from": "09-14", "to": "09-21", "hymn": "cross"},
+  {"slot": "entrance", "from": "12-25", "to": "12-31", "hymn": "nativity"},
+  {"slot": "entrance", "from": "01-01", "hymn": "circumcision"},
+  {"slot": "entrance", "from": "01-06", "to": "01-14", "hymn": "theophany"},
+  {"slot": "entrance", "from": "02-02", "to": "Leave-taking of the Encounter", "hymn": "presentation"},
+  {"slot": "entrance", "from": "03-25", "hymn": "annunciation"},
+  {"slot": "entrance", "from": "08-06", "to": "08-13", "hymn": "transfiguration"},
+  {"slot": "troparion", "from": -42, "hymn": "lent-1"},
+  {"slot": "troparion", "from": -35, "hymn": "lent-2"},
+  {"slot": "troparion", "from": -21, "hymn": "lent-4"},
+  {"slot": "troparion", "from": -14, "hymn": "lent-5"},
+  {"slot": "troparion", "from": -8, "hymn": "lazarus"},
+  {"slot": "troparion", "from": -7, "hymn": "palm", "only": true},
+  {"slot": "troparion", "from": 0, "to": 38, "hymn": "pascha"},
+  {"slot": "troparion", "from": 7, "to": 13, "hymn": "thomas", "only": true},
+  {"slot": "troparion", "from": 24, "to": 31, "hymn": "mid-pentecost", "days": "weekday"},
+  {"slot": "troparion", "from": 39, "to": 47, "hymn": "ascension"},
+  {"slot": "troparion", "from": 49, "to": 55, "hymn": "pentecost", "only": true},
+  {"slot": "troparion", "from": 56, "hymn": "all-saints"},
+  {"slot": "troparion", "from": "09-08", "to": "09-12", "hymn": "nativity-theotokos"},
+  {"slot": "troparion", "from": "09-14", "to": "09-21", "hymn": "cross"},
+  {"slot": "troparion", "from": "11-13", "hymn": "chrysostom"},
+  {"slot": "troparion", "from": "11-21", "to": "11-25", "hymn": "entrance-theotokos"},
+  {"slot": "troparion", "from": "12-06", "hymn": "nicholas"},
+  {"slot": "troparion", "from": "12-09", "hymn": "st-ann-maternity"},
+  {"slot": "troparion", "from": "12-25", "to": "12-31", "hymn": "nativity"},
+  {"slot": "troparion", "from": "12-26", "to": "12-31", "hymn": "joseph", "days": "sunday"},
+  {"slot": "troparion", "from": "01-01", "hymn": "circumcision"},
+  {"slot": "troparion", "from": "01-01", "hymn": "basil"},
+  {"slot": "troparion", "from": "01-06", "to": "01-14", "hymn": "theophany"},
+  {"slot": "troparion", "from": "01-25", "hymn": "gregory"},
+  {"slot": "troparion", "from": "02-02", "to": "Leave-taking of the Encounter", "hymn": "presentation"},
+  {"slot": "troparion", "from": "03-25", "hymn": "annunciation"},
+  {"slot": "troparion", "from": "04-23", "hymn": "george"},
+  {"slot": "troparion", "from": "06-19", "hymn": "jude"},
+  {"slot": "troparion", "from": "06-24", "hymn": "baptist"},
+  {"slot": "troparion", "from": "07-20", "hymn": "elias"},
+  {"slot": "troparion", "from": "07-25", "hymn": "st-ann"},
+  {"slot": "troparion", "from": "08-06", "to": "08-13", "hymn": "transfiguration"},
+  {"slot": "troparion", "from": "08-15", "to": "08-23", "hymn": "dormition"},
+  {"slot": "kondakion", "from": -70, "hymn": "publican"},
+  {"slot": "kondakion", "from": -63, "hymn": "prodigal"},
+  {"slot": "kondakion", "from": -57, "name": "the Saturday of the Deceased"},
+  {"slot": "kondakion", "from": -56, "hymn": "meatfare"},
+  {"slot": "kondakion", "from": -50, "name": "the God-bearing Fathers"},
+  {"slot": "kondakion", "from": -49, "hymn": "cheesefare"},
+  {"slot": "kondakion", "from": -42, "hymn": "triumphant"},
+  {"slot": "kondakion", "from": -35, "hymn": "triumphant"},
+  {"slot": "kondakion", "from": -28, "hymn": "triumphant"},
+  {"slot": "kondakion", "from": -21, "hymn": "triumphant"},
+  {"slot": "kondakion", "from": -8, "hymn": "lazarus"},
+  {"slot": "kondakion", "from": -7, "hymn": "palm"},
+  {"slot": "kondakion", "from": 0, "to": 35, "hymn": "pascha"},
+  {"slot": "kondakion", "from": 36, "to": 38, "name": "the Sunday of the Blind Man"},
+  {"slot": "kondakion", "from": 39, "to": 47, "hymn": "ascension"},
+  {"slot": "kondakion", "from": 48, "name": "the Saturday of the Deceased"},
+  {"slot": "kondakion", "from": 49, "to": 55, "hymn": "pentecost"},
+  {"slot": "kondakion", "from": -15, "hymn": "triumphant", "before": "03-26"},
+  {"slot": "kondakion", "from": -14, "hymn": "triumphant", "before": "03-26"},
+  {"slot": "kondakion", "from": -43, "hymn": "never-failing"},
+  {"slot": "kondakion", "from": -15, "hymn": "never-failing"},
+  {"slot": "kondakion", "from": "09-01", "name": "the Church’s New Year’s Day"},
+  {"slot": "kondakion", "from": "09-07", "name": "the Preparation of the Nativity of our Lady"},
+  {"slot": "kondakion", "from": "09-13", "name": "the Preparation of the Holy Cross"},
+  {"slot": "kondakion", "from": "11-20", "name": "the Preparation of the Presentation of our Lady"},
+  {"slot": "kondakion", "from": "12-09", "hymn": "st-ann-maternity"},
+  {"slot": "kondakion", "from": "02-01", "name": "the Preparation of the Presentation of our Lord"},
+  {"slot": "kondakion", "from": "03-24", "name": "the Preparation of the Annunciation"},
+  {"slot": "kondakion", "from": "03-25", "name": "the Annunciation"},
+  {"slot": "kondakion", "from": "06-23", "name": "the Visitation"},
+  {"slot": "kondakion", "from": "08-05", "name": "the Preparation of the Transfiguration"},
+  {"slot": "kondakion", "from": "08-14", "name": "the Preparation of the Dormition"},
+  {"slot": "kondakion", "from": "08-31", "name": "the Cincture of our Lady"},
+  {"slot": "kondakion", "from": "08-01", "hymn": "cross", "days": "weekday"},
+  {"slot": "kondakion", "from": "08-24", "to": "09-12", "hymn": "nativity-theotokos"},
+  {"slot": "kondakion", "from": "09-14", "to": "09-21", "hymn": "cross"},
+  {"slot": "kondakion", "from": "11-08", "to": "11-25", "hymn": "entrance-theotokos"},
+  {"slot": "kondakion", "from": "11-26", "to": "12-24", "hymn": "pre-nativity"},
+  {"slot": "kondakion", "from": "12-25", "to": "12-31", "hymn": "nativity"},
+  {"slot": "kondakion", "from": "01-01", "hymn": "circumcision"},
+  {"slot": "kondakion", "from": "01-02", "to": "01-05", "hymn": "pre-theophany"},
+  {"slot": "kondakion", "from": "01-06", "to": "01-14", "hymn": "theophany"},
+  {"slot": "kondakion", "from": "01-15", "to": "Leave-taking of the Encounter", "hymn": "presentation"},
+  {"slot": "kondakion", "from": "07-27", "to": "08-13", "hymn": "transfiguration"},
+  {"slot": "kondakion", "from": "08-15", "to": "08-23", "hymn": "dormition"},
+  {"slot": "hirmos", "from": -15, "name": "the Saturday of the Akathist"},
+  {"slot": "hirmos", "from": 24, "to": 31, "name": "Mid-Pentecost", "days": "weekday"},
+  {"slot": "hirmos", "from": -8, "hymn": "lazarus"},
+  {"slot": "hirmos", "from": -7, "hymn": "palm"},
+  {"slot": "hirmos", "from": 7, "to": 13, "hymn": "thomas"},
+  {"slot": "hirmos", "from": 0, "to": 38, "hymn": "pascha"},
+  {"slot": "hirmos", "from": 39, "to": 47, "hymn": "ascension"},
+  {"slot": "hirmos", "from": 49, "to": 55, "hymn": "pentecost"},
+  {"slot": "hirmos", "from": "09-08", "to": "09-12", "hymn": "nativity-theotokos"},
+  {"slot": "hirmos", "from": "09-14", "to": "09-21", "hymn": "cross"},
+  {"slot": "hirmos", "from": "11-21", "to": "11-25", "hymn": "entrance-theotokos"},
+  {"slot": "hirmos", "from": "12-25", "to": "12-31", "hymn": "nativity"},
+  {"slot": "hirmos", "from": "01-06", "to": "01-14", "hymn": "theophany"},
+  {"slot": "hirmos", "from": "02-02", "to": "Leave-taking of the Encounter", "hymn": "presentation"},
+  {"slot": "hirmos", "from": "03-25", "hymn": "annunciation"},
+  {"slot": "hirmos", "from": "08-06", "to": "08-13", "hymn": "transfiguration"},
+  {"slot": "hirmos", "from": "08-15", "to": "08-23", "hymn": "dormition"},
+  {"slot": "kinonikon", "from": -8, "hymn": "lazarus"},
+  {"slot": "kinonikon", "from": -7, "hymn": "palm"},
+  {"slot": "kinonikon", "from": 7, "to": 13, "hymn": "thomas"},
+  {"slot": "kinonikon", "from": 0, "to": 38, "hymn": "pascha"},
+  {"slot": "kinonikon", "from": 39, "to": 47, "hymn": "ascension"},
+  {"slot": "kinonikon", "from": 49, "to": 55, "hymn": "pentecost"},
+  {"slot": "kinonikon", "from": "09-08", "to": "09-12", "hymn": "nativity-theotokos"},
+  {"slot": "kinonikon", "from": "09-14", "to": "09-21", "hymn": "cross"},
+  {"slot": "kinonikon", "from": "12-25", "to": "12-31", "hymn": "nativity"},
+  {"slot": "kinonikon", "from": "01-06", "to": "01-14", "hymn": "theophany"},
+  {"slot": "kinonikon", "from": "02-02", "to": "Leave-taking of the Encounter", "hymn": "presentation"},
+  {"slot": "kinonikon", "from": "03-25", "hymn": "annunciation"},
+  {"slot": "kinonikon", "from": "08-06", "to": "08-13", "hymn": "transfiguration"},
+  {"slot": "kinonikon", "from": "12-09", "hymn": "st-ann-maternity"},
+  {"slot": "thanksgiving", "from": -7, "hymn": "palm"},
+  {"slot": "thanksgiving", "from": 0, "to": 38, "hymn": "pascha"},
+  {"slot": "thanksgiving", "from": 39, "to": 47, "hymn": "ascension"},
+  {"slot": "thanksgiving", "from": 49, "to": 55, "hymn": "pentecost"},
+  {"slot": "thanksgiving", "from": "09-14", "to": "09-21", "hymn": "cross"},
+  {"slot": "thanksgiving", "from": "12-25", "to": "12-31", "hymn": "nativity"},
+  {"slot": "thanksgiving", "from": "01-01", "hymn": "circumcision"},
+  {"slot": "thanksgiving", "from": "01-06", "to": "01-14", "hymn": "theophany"},
+  {"slot": "thanksgiving", "from": "02-02", "to": "Leave-taking of the Encounter", "hymn": "presentation"},
+  {"slot": "thanksgiving", "from": "08-06", "to": "08-13", "hymn": "transfiguration"},
+  {"slot": "antiphon", "from": -7, "hymn": "palm"},
+  {"slot": "antiphon", "from": 0, "to": 38, "hymn": "pascha"},
+  {"slot": "antiphon", "from": 39, "hymn": "ascension"},
+  {"slot": "antiphon", "from": 49, "hymn": "pentecost"},
+  {"slot": "antiphon", "from": "09-14", "hymn": "cross"},
+  {"slot": "antiphon", "from": "12-25", "hymn": "nativity"},
+  {"slot": "antiphon", "from": "01-01", "hymn": "circumcision"},
+  {"slot": "antiphon", "from": "01-06", "hymn": "theophany"},
+  {"slot": "antiphon", "from": "02-02", "hymn": "presentation"},
+  {"slot": "antiphon", "from": "08-06", "hymn": "transfiguration"},
+  {"slot": "antiphon", "from": 39, "to": 47, "hymn": "ascension", "days": "weekday"},
+  {"slot": "antiphon", "from": 49, "to": 55, "hymn": "pentecost", "days": "weekday"},
+  {"slot": "antiphon", "from": "09-08", "to": "09-12", "hymn": "nativity-theotokos", "days": "weekday"},
+  {"slot": "antiphon", "from": "09-14", "to": "09-21", "hymn": "cross", "days": "weekday"},
+  {"slot": "antiphon", "from": "11-21", "to": "11-25", "hymn": "entrance-theotokos", "days": "weekday"},
+  {"slot": "antiphon", "from": "12-25", "to": "12-31", "hymn": "nativity", "days": "weekday"},
+  {"slot": "antiphon", "from": "01-06", "to": "01-14", "hymn": "theophany", "days": "weekday"},
+  {"slot": "antiphon", "from": "02-02", "to": "Leave-taking of the Encounter", "hymn": "presentation", "days": "weekday"},
+  {"slot": "antiphon", "from": "03-25", "hymn": "annunciation", "days": "weekday"},
+  {"slot": "antiphon", "from": "08-06", "to": "08-13", "hymn": "transfiguration", "days": "weekday"},
+  {"slot": "antiphon", "from": "08-15", "to": "08-23", "hymn": "dormition", "days": "weekday"},
+  {"slot": "trisagion", "from": -8, "form": "baptized"},
+  {"slot": "trisagion", "from": -1, "to": 6, "form": "baptized"},
+  {"slot": "trisagion", "from": 38, "form": "baptized"},
+  {"slot": "trisagion", "from": 49, "to": 55, "form": "baptized"},
+  {"slot": "trisagion", "from": -28, "form": "cross"},
+  {"slot": "trisagion", "from": "12-25", "to": "12-31", "form": "baptized", "days": "weekday"},
+  {"slot": "trisagion", "from": "01-06", "to": "01-14", "form": "baptized", "days": "weekday"},
+  {"slot": "trisagion", "from": "09-14", "to": "09-21", "form": "cross"},
+  {"slot": "trisagion", "from": "08-01", "form": "cross"}
+ ]
+}

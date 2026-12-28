@@ -76,3 +76,32 @@ header { background: var(--lapis); color: #fff; }
 .tabs { position: fixed; inset: auto 0 0; height: var(--tabbar); padding-bottom: env(safe-area-inset-bottom); background: var(--surface); border-top: 1px solid var(--border); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .tabs a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .25rem; font-size: .8125rem; font-weight: 600; color: var(--ink-muted); }
 .tabs a[aria-current] { color: var(--porphyry); box-shadow: inset 0 3px 0 var(--gold); }
+
+.open { display: flex; align-items: center; justify-content: space-between; gap: .875rem; color: var(--porphyry); }
+.open > span { display: flex; flex-direction: column; gap: .125rem; }
+.open strong { font-size: 1.25rem; font-weight: 600; color: var(--ink); }
+.open span span { color: var(--ink-muted); }
+
+.reader-top { position: sticky; top: 0; z-index: 1; }
+.reader-header { display: flex; align-items: center; padding: calc(.5rem + env(safe-area-inset-top)) .375rem .5rem .25rem; }
+.reader-header h1 { flex: 1; font-size: 1.25rem; letter-spacing: .04em; }
+.reader-header a, .reader-header button { min-width: 48px; height: 48px; display: grid; place-items: center; color: var(--gold-on-lapis); font-weight: 700; }
+.reader-header button:disabled { opacity: .3; cursor: default; }
+.smaller { font-size: 1rem; }
+.larger { font-size: 1.5rem; }
+.switch { display: flex; gap: 4px; margin: .625rem 1.125rem 0; padding: 4px; background: var(--surface); border: 1px solid var(--border); border-radius: 999px; }
+.switch button { flex: 1; min-height: 44px; border-radius: 999px; font-weight: 600; }
+.switch [aria-pressed='true'] { background: var(--lapis); color: #fff; }
+.reading { padding: 1.25rem 1.5rem 1.75rem; gap: 2rem; font-size: var(--reading); overflow-wrap: anywhere; }
+.reading section { gap: .7em; scroll-margin-top: 5.5rem; }
+.reading h2 { margin: 0; font-size: .9375rem; color: var(--lapis); display: flex; align-items: center; gap: .625rem; }
+.reading h2::after { content: ''; flex: 1; min-width: 1rem; height: 1px; background: var(--gold); }
+.reading h3 { margin: .5em 0 0; font: 600 .76em/1.4 'Literata', Georgia, serif; color: var(--lapis); }
+.people { font-weight: 600; }
+.cue { font-size: .76em; line-height: 1.45; color: var(--ink-muted); }
+.cue b { font-weight: 600; color: var(--ink); }
+.rubric { font-size: .76em; line-height: 1.45; font-weight: 400; font-style: italic; color: var(--porphyry); }
+.reading-link { align-self: flex-start; min-height: 44px; display: flex; align-items: center; font-size: 1.0625rem; font-weight: 600; color: var(--porphyry); }
+.chips { position: fixed; inset: auto 0 0; height: var(--tabbar); padding: 0 .875rem env(safe-area-inset-bottom); background: var(--ground); border-top: 1px solid var(--border); display: flex; align-items: center; gap: .5rem; overflow-x: auto; scrollbar-width: none; }
+.chips button { flex: none; min-height: 44px; padding: 0 1rem; border-radius: 999px; border: 1px solid #CFC3A6; background: var(--surface); font-size: .9375rem; font-weight: 600; }
+.chips [aria-current] { background: var(--lapis); border-color: var(--lapis); color: #fff; }

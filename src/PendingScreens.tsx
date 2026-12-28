@@ -1,4 +1,4 @@
-import { Mosaic, Section } from './ui';
+import { Chevron, Mosaic, Section } from './ui';
 
 const Header = ({ title }: { title: string }) => <><header class="plain-header"><h1>{title}</h1></header><Mosaic /></>;
 
@@ -6,14 +6,15 @@ const List = ({ items }: { items: [string, string][] }) => (
   <ul class="card pending">{items.map(([name, note]) => <li key={name}><strong>{name}</strong><span>{note}</span></li>)}</ul>
 );
 
-/** Nothing here opens until the chancery approves the texts. */
+/** Only the Divine Liturgy opens so far; the rest wait on approved texts. */
 export const PrayersScreen = () => (
   <>
     <Header title="Prayers and Rites" />
     <main>
-      <p class="card notice">These will be added once the approved translations are available.</p>
-      <Section title="Services"><List items={[['Divine Liturgy', 'Saint John Chrysostom'], ['Orthros', 'Morning prayer'], ['Vespers', 'Evening prayer']]} /></Section>
-      <Section title="Rites"><List items={[['Baptism', "With the sponsors' parts"], ['Funeral', 'At the wake and the cemetery'], ['Crowning, Churching, Memorial', 'Later']]} /></Section>
+      <Section title="Services">
+        <a class="card open" href="#/prayers/divine-liturgy"><span><strong>Divine Liturgy</strong><span>Saint John Chrysostom</span></span><Chevron /></a>
+      </Section>
+      <Section title="Still to come"><List items={[['Orthros', 'Morning prayer'], ['Vespers', 'Evening prayer'], ['Baptism', "With the sponsors' parts"], ['Funeral', 'At the wake and the cemetery'], ['Crowning, Churching, Memorial', 'Later']]} /></Section>
     </main>
   </>
 );

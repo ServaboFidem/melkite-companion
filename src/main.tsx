@@ -1,5 +1,6 @@
 import '@fontsource/cinzel/latin-600.css';
 import '@fontsource/literata/latin-400.css';
+import '@fontsource/literata/latin-400-italic.css';
 import '@fontsource/literata/latin-600.css';
 import '@fontsource/literata/latin-700.css';
 import { render } from 'preact';

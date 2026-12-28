@@ -160,3 +160,6 @@ vite.config.ts.timestamp-*
 
 # Cloudflare build output
 .cloudflare/
+
+# Source books and calendars, kept local
+/resources/

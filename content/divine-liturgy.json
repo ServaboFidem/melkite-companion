@@ -1,0 +1,1510 @@
+{
+ "title": "Divine Liturgy",
+ "subtitle": "Saint John Chrysostom",
+ "source": "Common English Translation of the Divine and Holy Liturgy of Saint John Chrysostom, Eparchy of Newton, 2009",
+ "sections": [
+  {
+   "id": "litany",
+   "chip": "Litany",
+   "title": "The Litany of Peace",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Blessed is the Kingdom of the Father and the Son and the Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen"
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "In peace let us pray to the Lord"
+    },
+    {
+     "kind": "people",
+     "note": "To be repeated after each petition",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us remember our all-holy, spotless, most highly blessed and glorious Lady, the Theotokos and ever-virgin Mary, with all the saints, and commend ourselves and one another and our whole life to Christ God."
+    },
+    {
+     "kind": "people",
+     "text": "To You, O Lord."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "For all glory, honor and worship, are Your due, Father, Son and Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen"
+    }
+   ]
+  },
+  {
+   "id": "antiphons",
+   "chip": "Antiphons",
+   "title": "The Order of Antiphons",
+   "items": [
+    {
+     "kind": "rubric",
+     "text": "For Feasts of our Lord and of the Theotokos, their octaves, and their leave-takings, proper Antiphons are said."
+    },
+    {
+     "kind": "title",
+     "text": "First Antiphon"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "Shout joyfully to the Lord, all the earth, sing praise to His name.",
+     "when": "sunday"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "It is good to give thanks to the Lord, and to sing praises to Your name, O Most High.",
+     "when": "weekday"
+    },
+    {
+     "kind": "people",
+     "text": "Through the prayers of the Theotokos, O Savior, save us!"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "Say to God: “How awesome are Your deeds! So great is Your power that Your enemies cringe before You.”",
+     "when": "sunday"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "To proclaim Your mercy in the morning, and Your faithfulness throughout the night.",
+     "when": "weekday"
+    },
+    {
+     "kind": "people",
+     "text": "Through the prayers of the Theotokos, O Savior, save us!"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "Let all the earth worship You and sing praises to You; let it sing praises to Your name, O Most High.",
+     "when": "sunday"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "For the Lord our God is upright and there is no wrong in Him.",
+     "when": "weekday"
+    },
+    {
+     "kind": "people",
+     "text": "Through the prayers of the Theotokos, O Savior, save us!"
+    },
+    {
+     "kind": "people",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit, now and always and forever and ever. Amen."
+    },
+    {
+     "kind": "people",
+     "text": "Through the prayers of the Theotokos, O Savior, save us!"
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Again and again in peace, let us pray to the Lord."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Help us, save us, have mercy on us and protect us, O God, by Your grace."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us remember our all-holy, spotless, most highly blessed and glorious Lady the Theotokos and Ever-virgin Mary, with all the saints, and commend ourselves and one another and our whole life to Christ God."
+    },
+    {
+     "kind": "people",
+     "text": "To You, O Lord."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "For Yours is the dominion, and Yours is the kingdom and the power and the glory, Father, Son and Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen"
+    },
+    {
+     "kind": "title",
+     "text": "Second Antiphon"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "Be gracious to us, O God, and bless us; let Your face shine on us, and have mercy on us.",
+     "when": "sunday"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "The Lord reigns. He is clothed in majesty; robed is the Lord and girt about with strength.",
+     "when": "weekday"
+    },
+    {
+     "kind": "people",
+     "text": "O Son of God who are risen from the dead, save us who sing to You: Alleluia!",
+     "when": "sunday"
+    },
+    {
+     "kind": "people",
+     "text": "Through the prayers of Your saints, O Lord, save us!",
+     "when": "weekday"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "That Your name may be known upon earth, among all nations Your salvation.",
+     "when": "sunday"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "For He has made the world firm, which shall not be moved.",
+     "when": "weekday"
+    },
+    {
+     "kind": "people",
+     "text": "O Son of God who are risen from the dead, save us who sing to You: Alleluia!",
+     "when": "sunday"
+    },
+    {
+     "kind": "people",
+     "text": "Through the prayers of Your saints, O Lord, save us!",
+     "when": "weekday"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "Let all the peoples praise You, O God, let all the peoples praise You.",
+     "when": "sunday"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "Holiness befits Your house, O Lord, for length of days.",
+     "when": "weekday"
+    },
+    {
+     "kind": "people",
+     "text": "O Son of God who are risen from the dead, save us who sing to You: Alleluia!",
+     "when": "sunday"
+    },
+    {
+     "kind": "people",
+     "text": "Through the prayers of Your saints, O Lord, save us!",
+     "when": "weekday"
+    },
+    {
+     "kind": "people",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit, now and always and forever and ever. Amen."
+    },
+    {
+     "kind": "title",
+     "text": "Hymn of the Incarnate Word"
+    },
+    {
+     "kind": "people",
+     "text": "O Only-Begotten Son and Word of God, immortal as You are, You condescended for our salvation to be incarnate of the holy Theotokos and ever-Virgin Mary, and without undergoing change, You became man; You were crucified, O Christ God, and You crushed death by Your death; You who are One of the Holy Trinity, equal in glory with the Father and the Holy Spirit, save us."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Again and again in peace, let us pray to the Lord."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Help us, save us, have mercy on us and protect us, O God, by Your grace."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us remember our all-holy, spotless, most highly blessed and glorious lady the Theotokos and Ever-Virgin Mary, with all the saints, and commend ourselves and one another and our whole life to Christ God."
+    },
+    {
+     "kind": "people",
+     "text": "To You, O Lord."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "For You are good, O our God, and You love mankind and we render glory to You, Father, Son and Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "title",
+     "text": "Third Antiphon"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "Come let us sing joyfully to the Lord; let us shout with joy to God our Savior."
+    },
+    {
+     "kind": "proper",
+     "text": "antiphon"
+    },
+    {
+     "kind": "people",
+     "text": "O Son of God who are wonderful in Your saints, save us who sing to You: Alleluia!",
+     "when": "weekday",
+     "unless": "antiphon"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "Let us come into His presence with thanksgiving, and let us joyfully sing psalms to Him."
+    },
+    {
+     "kind": "proper",
+     "text": "antiphon"
+    },
+    {
+     "kind": "people",
+     "text": "O Son of God who are wonderful in Your saints, save us who sing to You: Alleluia!",
+     "when": "weekday",
+     "unless": "antiphon"
+    },
+    {
+     "kind": "cue",
+     "who": "Reader",
+     "text": "For God is a great Lord, and a great King over all the earth."
+    },
+    {
+     "kind": "proper",
+     "text": "antiphon"
+    },
+    {
+     "kind": "people",
+     "text": "O Son of God who are wonderful in Your saints, save us who sing to You: Alleluia!",
+     "when": "weekday",
+     "unless": "antiphon"
+    }
+   ]
+  },
+  {
+   "id": "entrance",
+   "chip": "Entrance",
+   "title": "The Little Entrance",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Wisdom. Let us stand."
+    },
+    {
+     "kind": "title",
+     "text": "Entrance Hymn"
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Come let us worship and bow down before Christ.",
+     "unless": "entrance"
+    },
+    {
+     "kind": "people",
+     "text": "O Son of God, who are risen from the dead, save us who sing to You: Alleluia.",
+     "when": "sunday",
+     "unless": "entrance"
+    },
+    {
+     "kind": "people",
+     "text": "O Son of God, who are wonderful in Your saints, save us who sing to You: Alleluia",
+     "when": "weekday",
+     "unless": "entrance"
+    },
+    {
+     "kind": "proper",
+     "text": "entrance"
+    },
+    {
+     "kind": "title",
+     "text": "The Hymns of the Day"
+    },
+    {
+     "kind": "proper",
+     "text": "troparion"
+    },
+    {
+     "kind": "rubric",
+     "text": "The Troparion of the patron of the church is then sung. The Troparia are concluded with the chanting of the final Kontakion."
+    },
+    {
+     "kind": "rubric",
+     "text": "Final Kontakion for ordinary Sundays and Weekdays",
+     "unless": "kondakion",
+     "when": [
+      "sunday",
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "kind": "people",
+     "text": "O Never-Failing Protectress of Christians and their ever-present intercessor before the Creator, despise not the petitions of us sinners, but in your goodness extend your help to us who call upon you with confidence. Hasten, O Theotokos, to intercede for us, for you have always protected those who honor you.",
+     "unless": "kondakion",
+     "when": [
+      "sunday",
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    },
+    {
+     "kind": "rubric",
+     "text": "Final Kontakion for ordinary Saturdays",
+     "unless": "kondakion",
+     "when": 6
+    },
+    {
+     "kind": "people",
+     "text": "O Lord, Creator of the universe, the world offers You as first-fruits of the earth the God-bearing martyrs. Through their intercessions, protect your Church in permanent peace, for the sake of the Theotokos, O Most-Merciful One.",
+     "unless": "kondakion",
+     "when": 6
+    },
+    {
+     "kind": "proper",
+     "text": "kondakion"
+    }
+   ]
+  },
+  {
+   "id": "trisagion",
+   "chip": "Trisagion",
+   "title": "The Trisagion Hymn",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "For You are Holy, O our God, and we render glory to You, Father, Son and the Holy Spirit, now and always…"
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "...and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "people",
+     "note": "Three times",
+     "text": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us.",
+     "form": "ordinary"
+    },
+    {
+     "kind": "people",
+     "text": "Glory be to the Father and to the Son and to the Holy Spirit, now and always and forever and ever. Amen.",
+     "form": "ordinary"
+    },
+    {
+     "kind": "people",
+     "text": "Holy Immortal One, have mercy on us.",
+     "form": "ordinary"
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Dy-na-mis",
+     "form": "ordinary"
+    },
+    {
+     "kind": "people",
+     "text": "Holy God, Holy Mighty One, Holy Immortal One, have mercy on us.",
+     "form": "ordinary"
+    },
+    {
+     "kind": "rubric",
+     "text": "On the Feasts of the Nativity of our Lord and the Theophany, their octaves, and their leave-takings (unless it is a Sunday); on Lazarus Saturday; Great and Holy Saturday; Easter Sunday, its week and its leave-taking; on Pentecost Sunday, its octave, and its leave-taking, the Trisagion is replaced by the following hymn:",
+     "form": "baptized"
+    },
+    {
+     "kind": "people",
+     "note": "Three times",
+     "text": "All of you who have been baptized into Christ, have put on Christ. Alleluia.",
+     "form": "baptized"
+    },
+    {
+     "kind": "people",
+     "text": "Glory be to the Father and to the Son and to the Holy Spirit, now and always and forever and ever, Amen.",
+     "form": "baptized"
+    },
+    {
+     "kind": "people",
+     "text": "Have put on Christ. Alleluia.",
+     "form": "baptized"
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Dy-na-mis.",
+     "form": "baptized"
+    },
+    {
+     "kind": "people",
+     "text": "All of you who have been baptized into Christ, have put on Christ. Alleluia.",
+     "form": "baptized"
+    },
+    {
+     "kind": "rubric",
+     "text": "On the Feast of the Exaltation of the Holy Cross, its octave and its leave-taking; on August 1st; and on the Third Sunday of Great Lent, the following hymn is chanted:",
+     "form": "cross"
+    },
+    {
+     "kind": "people",
+     "note": "Three times",
+     "text": "We bow in worship before Your Cross, O Master, and we give praise to Your Holy Resurrection.",
+     "form": "cross"
+    },
+    {
+     "kind": "people",
+     "text": "Glory be to the Father and to the Son and to the Holy Spirit, now and always and forever and ever, Amen.",
+     "form": "cross"
+    },
+    {
+     "kind": "people",
+     "text": "and we give praise to your Holy Resurrection.",
+     "form": "cross"
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Dy-na-mis.",
+     "form": "cross"
+    },
+    {
+     "kind": "people",
+     "text": "We bow in worship before Your Cross, O Master, and we give praise to Your Holy Resurrection.",
+     "form": "cross"
+    }
+   ]
+  },
+  {
+   "id": "epistle",
+   "chip": "Epistle",
+   "title": "The Epistle",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us be attentive!"
+    },
+    {
+     "kind": "rubric",
+     "text": "The Reader chants the refrain. The People repeat it."
+    },
+    {
+     "kind": "rubric",
+     "text": "The Reader chants the verse. The People repeat the refrain"
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Wisdom!"
+    },
+    {
+     "kind": "reading",
+     "text": "Epistle"
+    }
+   ]
+  },
+  {
+   "id": "gospel",
+   "chip": "Gospel",
+   "title": "The Holy Gospel",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Peace be to you, Reader."
+    },
+    {
+     "kind": "people",
+     "text": "Alleluia. Alleluia. Alleluia."
+    },
+    {
+     "kind": "rubric",
+     "text": "Reader reads the first verse."
+    },
+    {
+     "kind": "people",
+     "text": "Alleluia. Alleluia. Alleluia."
+    },
+    {
+     "kind": "rubric",
+     "text": "Reader reads the second verse."
+    },
+    {
+     "kind": "people",
+     "text": "Alleluia. Alleluia. Alleluia."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Wisdom. Let us stand and listen to the Holy Gospel"
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Peace be to all."
+    },
+    {
+     "kind": "people",
+     "text": "And to your spirit."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "A reading from the Holy Gospel according to Saint N. the Evangelist."
+    },
+    {
+     "kind": "people",
+     "text": "Glory to You, O Lord. Glory to You."
+    },
+    {
+     "kind": "reading",
+     "text": "Gospel"
+    },
+    {
+     "kind": "rubric",
+     "text": "At the end of the Gospel we sing:"
+    },
+    {
+     "kind": "people",
+     "text": "Glory to You, O Lord. Glory to You."
+    }
+   ]
+  },
+  {
+   "id": "ektene",
+   "chip": "Ektene",
+   "title": "The Ektene",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us all say with our whole soul and our whole mind, let us all say:"
+    },
+    {
+     "kind": "people",
+     "note": "three times - to be repeated after each petition.",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "For You are merciful, O God, and You love mankind and to You we render glory, Father, Son and Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "title",
+     "text": "Catechumen Prayers"
+    },
+    {
+     "kind": "rubric",
+     "text": "If there are Catechumens, the following prayers and litanies are done at this point."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Catechumens, pray to the Lord"
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us faithful pray for the catechumens."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "That the Lord may have mercy on them."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "That He instruct them in the word of truth."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "That He open to them the Gospel of righteousness."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "That He join them to His holy, catholic and apostolic Church."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Save them, have mercy on them, help them and protect them, O God, by Your grace."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Catechumens, bow your heads to the Lord."
+    },
+    {
+     "kind": "people",
+     "text": "To You, O Lord."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "That with us they too may glorify Your most noble and magnificent name, Father, Son and Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "title",
+     "text": "Prayers of the Faithful"
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "All we faithful, again and again in peace let us pray to the Lord."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Help us, save us, have mercy on us and protect us, O God, by Your grace."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "For all glory, honor and worship are Your due, Father, Son and Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Again and again in peace let us pray to the Lord."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Help us, save us, have mercy on us and protect us, O God, by Your grace."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "That being ever protected by Your power we may render glory to You, Father, Son and Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen"
+    }
+   ]
+  },
+  {
+   "id": "great-entrance",
+   "chip": "Great Entrance",
+   "title": "The Great Entrance",
+   "items": [
+    {
+     "kind": "title",
+     "text": "The Cherubic Hymn"
+    },
+    {
+     "kind": "people",
+     "text": "We who mystically represent the Cherubim, and sing to the Life-Giving Trinity the thrice-holy hymn, let us lay aside all earthly cares, to receive the King of all."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "May the Lord God remember us all in His kingdom at all times, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen"
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "May the Lord God remember us all in His kingdom at all times, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen. Invisibly escorted by angel hosts. Alleluia! Alleluia! Alleluia!"
+    },
+    {
+     "kind": "title",
+     "text": "Litany of the Gifts"
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us complete our prayer to the Lord."
+    },
+    {
+     "kind": "people",
+     "note": "To be repeated after each petition",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Through the mercies of Your Only-Begotten Son, with whom You are blessed, together with Your All-Holy, Good and Life-Giving Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Peace be to all."
+    },
+    {
+     "kind": "people",
+     "text": "And to your spirit."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us love one another that with one mind we may confess:"
+    },
+    {
+     "kind": "people",
+     "text": "The Father, the Son and the Holy Spirit, Trinity, one in essence and undivided."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Christ is among us."
+    },
+    {
+     "kind": "people",
+     "text": "He is and always will be."
+    },
+    {
+     "kind": "rubric",
+     "text": "Meanwhile, especially during solemnities, the concelebrants give the kiss of peace to each other in the Holy Place, while the faithful greet each other from their places, repeating the same greeting each time."
+    }
+   ]
+  },
+  {
+   "id": "creed",
+   "chip": "Creed",
+   "title": "The Creed",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "In wisdom let us be attentive!"
+    },
+    {
+     "kind": "people",
+     "text": "I believe in one God, Father Almighty, Creator of Heaven and earth and of all things visible and invisible. And in one Lord Jesus Christ, the Only-Begotten Son of God, begotten of the Father before all ages. Light of Light, true God of true God, begotten, not made, of one essence with the Father, by whom all things were made. Who, for us men and for our salvation, came down from Heaven, and was incarnate of the Holy Spirit and the Virgin Mary, and became man. He was crucified for us under Pontius Pilate, suffered, and was buried. He rose again on the third day in accordance with the Scriptures, ascended into Heaven, and is enthroned at the right hand of the Father. He will come again with glory to judge the living and the dead and of His Kingdom there shall be no end. And in the Holy Spirit, the Lord, the Giver of Life, who proceeds from the Father, who together with the Father and the Son is worshipped and glorified, who spoke through the prophets. And in one, holy, catholic, and apostolic Church. I profess one baptism for the remission of sins. I look forward to the resurrection of the dead and the life of the world to come. Amen."
+    }
+   ]
+  },
+  {
+   "id": "anaphora",
+   "chip": "Anaphora",
+   "title": "The Anaphora",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us stand well, let us stand in awe, let us be attentive to offer the holy oblation in peace."
+    },
+    {
+     "kind": "people",
+     "text": "A mercy of peace, a sacrifice of praise."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "The grace of our Lord Jesus Christ, and the love of God the Father and the communion of the Holy Spirit be with you all."
+    },
+    {
+     "kind": "people",
+     "text": "And with your spirit."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Let us lift up our hearts."
+    },
+    {
+     "kind": "people",
+     "text": "We lift them up to the Lord."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Let us give thanks to the Lord."
+    },
+    {
+     "kind": "people",
+     "text": "It is fitting and right."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Singing, proclaiming, shouting the hymn of victory and saying:"
+    },
+    {
+     "kind": "people",
+     "text": "Holy, Holy, Holy, Lord of Sabaoth, Heaven and earth are filled with Your glory. Hosanna in the highest. Blessed is He who comes in the name of the Lord. Hosanna in the highest."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Take, eat, this is My Body, which is broken for you for the remission of sins."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Drink of this all of you, this is My Blood of the new covenant, which is shed for you and for many for the remission of sins."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "We offer You Your own, from what is Your own, in all and for the sake of all."
+    },
+    {
+     "kind": "people",
+     "text": "We praise You, we bless You, we give thanks to You, O Lord, and we pray to You, O our God."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Bless the holy bread, Master."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "And make this bread the precious Body of Your Christ."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Bless the holy Chalice, Master"
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "And that which is in this Chalice the precious Blood of Your Christ."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Bless both, Master."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Changing them by Your Holy Spirit."
+    },
+    {
+     "kind": "people",
+     "text": "Amen. Amen. Amen."
+    },
+    {
+     "kind": "title",
+     "text": "Hirmos"
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Especially for our all-holy, spotless, most highly-blessed and glorious Lady, the Theotokos and Ever-virgin Mary."
+    },
+    {
+     "kind": "proper",
+     "text": "hirmos"
+    },
+    {
+     "kind": "people",
+     "text": "It is truly right to call you blessed, O Theotokos. You are ever-blessed and all-blameless, and the Mother of our God. Higher in honor than the Cherubim and more glorious beyond compare than the Seraphim, you gave birth to God the Word in virginity. You are truly Theotokos, you do we exalt.",
+     "unless": "hirmos"
+    },
+    {
+     "kind": "rubric",
+     "text": "For the feasts of our Lord and of the Theotokos their octaves and their leave-takings, we sing the Hirmos of the Ninth Ode of the feast instead of “It is truly right…”",
+     "unless": "hirmos"
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "…rightly dispensing the word of Your truth."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "For our government, protected by God; for the salvation and help of the people here present; for those whom each of us has in mind; and for all men and women."
+    },
+    {
+     "kind": "people",
+     "text": "Remember all men and women."
+    },
+    {
+     "kind": "rubric",
+     "text": "Or:"
+    },
+    {
+     "kind": "people",
+     "text": "Sanctify them in their ministry and protect all the faithful."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "And grant that with one mouth and one heart we may glorify and extol Your most noble and magnificent name, Father, Son and Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen"
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "And may the mercies of our great God and Savior Jesus Christ be with you all."
+    },
+    {
+     "kind": "people",
+     "text": "And with your spirit."
+    }
+   ]
+  },
+  {
+   "id": "lords-prayer",
+   "chip": "Our Father",
+   "title": "Preparation for Holy Communion",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Now that we have remembered all the saints, again and again in peace let us pray to the Lord."
+    },
+    {
+     "kind": "people",
+     "note": "To be repeated after each petition",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "title",
+     "text": "The Aitesis"
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "That this whole day may be perfect, holy, peaceful and without sin, let us ask the Lord."
+    },
+    {
+     "kind": "people",
+     "note": "To be repeated after each petition.",
+     "text": "Grant this, O Lord."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us ask for unity of faith and the communion of the Holy Spirit, let us commend ourselves and one another and our whole life to Christ God."
+    },
+    {
+     "kind": "people",
+     "text": "To You, O Lord."
+    },
+    {
+     "kind": "title",
+     "text": "The Lord’s Prayer"
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "And make us worthy, Master, to dare with confidence and without condemnation to call You Father, O God of Heaven and to say:"
+    },
+    {
+     "kind": "people",
+     "text": "Our Father, who art in Heaven, hallowed be Thy name, Thy Kingdom come. Thy will be done on earth as it is in Heaven. Give us this day our daily bread, and forgive us our trespasses as we forgive those who trespass against us, and lead us not into temptation, but deliver us from evil."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "For Thine is the Kingdom and the power and glory, Father, Son and Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Peace be to all."
+    },
+    {
+     "kind": "people",
+     "text": "And to your spirit."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Bow your heads to the Lord."
+    },
+    {
+     "kind": "people",
+     "text": "To You, O Lord."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Through the grace and mercies and love for mankind of Your Only-Begotten Son, with whom You are blessed, together with Your All-Holy, Good and Life-Giving Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen"
+    }
+   ]
+  },
+  {
+   "id": "communion",
+   "chip": "Communion",
+   "title": "Holy Communion",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us be attentive."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Holy gifts for the holy."
+    },
+    {
+     "kind": "people",
+     "text": "One is Holy, one is Lord, Jesus Christ, to the glory of God the Father. Amen."
+    },
+    {
+     "kind": "title",
+     "text": "Communion Hymn"
+    },
+    {
+     "kind": "rubric",
+     "text": "On Sundays",
+     "when": "sunday",
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "people",
+     "text": "Praise the Lord from the heavens! Praise Him in the highest. Alleluia.",
+     "when": "sunday",
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "rubric",
+     "text": "Monday",
+     "when": 1,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "people",
+     "text": "You make Your angels like winds and Your ministers like blazing fires. Alleluia.",
+     "when": 1,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "rubric",
+     "text": "Tuesday",
+     "when": 2,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "people",
+     "text": "The just shall be remembered forever. Alleluia.",
+     "when": 2,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "rubric",
+     "text": "Wednesday",
+     "when": 3,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "people",
+     "text": "I will take the Chalice of salvation and call upon the name of the Lord. Alleluia.",
+     "when": 3,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "rubric",
+     "text": "Thursday",
+     "when": 4,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "people",
+     "text": "Their voice has gone forth over the whole world, and their words to the limits of the universe. Alleluia",
+     "when": 4,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "rubric",
+     "text": "Friday",
+     "when": 5,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "people",
+     "text": "Let the light of Your face shine on us, O Lord. Alleluia.",
+     "when": 5,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "rubric",
+     "text": "Saturday",
+     "when": 6,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "people",
+     "text": "Rejoice in the Lord, you just. Praise Him, all you upright of heart.",
+     "when": 6,
+     "unless": "kinonikon"
+    },
+    {
+     "kind": "proper",
+     "text": "kinonikon"
+    },
+    {
+     "kind": "title",
+     "text": "Prayers of Preparation"
+    },
+    {
+     "kind": "rubric",
+     "text": "After the Kinonikon and psalm verses, the people may recite one of them or more."
+    },
+    {
+     "kind": "people",
+     "text": "I believe, Lord, and profess that You are the Christ, the Son of the Living God, come to this world to save sinners, of whom I am the greatest. I believe also that this is really Your spotless Body and that this is really Your precious Blood. Wherefore, I pray to You: have mercy on me and pardon my offenses, the deliberate and the indeliberate, those committed in word and in deed, whether knowingly or inadvertently, and count me worthy to share without condemnation Your spotless Mysteries, for the remission of sins and for eternal life. Amen."
+    },
+    {
+     "kind": "people",
+     "text": "Receive me now, O Son of God, as a participant in your Mystical Supper, for I will not reveal Your mystery to Your enemies, nor give You a kiss like Judas, but like the thief, I confess You: remember me, Lord, in Your kingdom."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, I am not worthy that You should enter under the stained roof of my soul, but as You accepted to be born in a cave and laid down in a manger for animals, and to enter the house of Simon the Leper, and to receive, when she approached You, the sinful woman who resembled me: deign to enter both into the manger of my senseless soul and into my stained body, the body of a dead and leprous man. And as You did not recoil when the mouth of the sinful woman kissed Your spotless feet, likewise, my Master and God, do not shun the sinner that I am, but in Your goodness and love for mankind, grant that I may become a communicant of Your All-Holy Body and Blood."
+    },
+    {
+     "kind": "people",
+     "text": "O our God, remit, forgive, excuse my transgressions by which I sinned against You, knowingly or inadvertently, in word or in deed. In Your goodness and love for mankind, hold me excused for all of them. Through the prayers of Your all-pure and ever-virgin Mother, grant that I may partake without condemnation of Your precious and spotless Body, for the healing of my soul and body. For Yours in the kingdom and the power and the glory, forever and ever. Amen."
+    },
+    {
+     "kind": "people",
+     "text": "May the reception of Your Holy Mysteries, Lord, be for me not to judgment or condemnation, but to the healing of my soul and body."
+    },
+    {
+     "kind": "title",
+     "text": "Receiving Holy Communion"
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Approach with fear of God, with faith and with love."
+    },
+    {
+     "kind": "people",
+     "text": "Amen, Amen. Blessed is He who comes in the name of the Lord. The Lord is God and He has appeared to us."
+    },
+    {
+     "kind": "rubric",
+     "text": "The faithful approach with their arms crossed on their breast. Each one says his name clearly before receiving the Holy Eucharist."
+    },
+    {
+     "kind": "rubric",
+     "text": "During Communion, the Choir sings:"
+    },
+    {
+     "kind": "people",
+     "text": "Receive me now, O Son of God, as a participant in Your mystical supper, for I will not betray Your mystery to Your enemies, nor give You a kiss like Judas, but like the thief I confess You: Remember me, O Lord, in Your kingdom."
+    }
+   ]
+  },
+  {
+   "id": "thanksgiving",
+   "chip": "Thanksgiving",
+   "title": "Thanksgiving",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "O God, save Your people, and bless Your inheritance."
+    },
+    {
+     "kind": "proper",
+     "text": "thanksgiving"
+    },
+    {
+     "kind": "people",
+     "text": "We have seen the True Light, we have received the Heavenly Spirit, we have found the True Faith, worshipping the undivided Trinity who has saved us.",
+     "unless": "thanksgiving"
+    },
+    {
+     "kind": "rubric",
+     "text": "On the feasts of the Lord, their octaves and their leave-takings, this hymn is replaced by the Troparion of the feast.",
+     "unless": "thanksgiving"
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Blessed is our God at all times, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "rubric",
+     "text": "The following hymn may be added:"
+    },
+    {
+     "kind": "people",
+     "text": "Let our mouth be filled with Your praise, O Lord, for You have counted us worthy to share Your holy, immortal, and spotless Mysteries; keep us in sanctification that we may sing Your glory, meditating on Your holiness all the day. Alleluia, Alleluia, Alleluia."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us stand. Now that we have received the divine, holy, spotless, immortal, heavenly, life-giving, awesome Mysteries of Christ, let us give worthy thanks to the Lord."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us ask that this whole day may be perfect, holy, peaceful and without sin, and let us commend ourselves and one another and our whole life to Christ God."
+    },
+    {
+     "kind": "people",
+     "text": "To You, O Lord."
+    },
+    {
+     "kind": "title",
+     "text": "Prayer of Thanksgiving"
+    },
+    {
+     "kind": "rubric",
+     "text": "As he folds the Antimension, the Priest prays the following prayer and the People may join him."
+    },
+    {
+     "kind": "people",
+     "text": "We thank You, Master who love mankind, benefactor of our souls, for having today made us worthy of Your heavenly and immortal Mysteries. Make straight our paths, establish us in Your fear, guard our lives, steady our footsteps, through the prayers and supplications of the glorious Theotokos and Ever-Virgin Mary and all Your saints."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "For You are our sanctification, and we render glory to You, Father, Son and Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Let us go forth in peace."
+    },
+    {
+     "kind": "people",
+     "text": "In the name of the Lord."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us pray to the Lord."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    }
+   ]
+  },
+  {
+   "id": "dismissal",
+   "chip": "Dismissal",
+   "title": "Prayer behind the Ambon",
+   "items": [
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "…for every good gift and every perfect grace is from above, coming down from You, the Father of Lights; and to You we render glory, thanksgiving and worship, Father, Son and Holy Spirit, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "note": "Three times",
+     "text": "Amen. Blessed be the name of the Lord, now and forever."
+    },
+    {
+     "kind": "cue",
+     "who": "Deacon",
+     "text": "Let us pray to the Lord."
+    },
+    {
+     "kind": "people",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "May the blessing of the Lord and His mercy be upon you through His grace and love for mankind, at all times, now and always and forever and ever."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    },
+    {
+     "kind": "title",
+     "text": "Apolysis"
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "Glory to You, Christ God, our hope, glory to You."
+    },
+    {
+     "kind": "rubric",
+     "text": "Optional:"
+    },
+    {
+     "kind": "people",
+     "text": "Glory be to the Father, and to the Son, and to the Holy Spirit, now and always and forever and ever. Amen."
+    },
+    {
+     "kind": "people",
+     "note": "Three times",
+     "text": "Lord, have mercy."
+    },
+    {
+     "kind": "people",
+     "text": "Give the blessing, Master, in the name of the Lord."
+    },
+    {
+     "kind": "cue",
+     "who": "Priest",
+     "text": "…may this same Christ have mercy on us and save us, for He is good and loves mankind."
+    },
+    {
+     "kind": "people",
+     "text": "Amen."
+    }
+   ]
+  }
+ ]
+}
