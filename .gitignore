@@ -158,8 +158,16 @@ vite.config.ts.timestamp-*
 /.opencode
 /mockup
 
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+graft/
+.opencode
+opencode.json
+research/artifacts/
+
 # Cloudflare build output
 .cloudflare/
 
 # Source books and calendars, kept local
 /resources/
+# Unreviewed OMR/LLM score drafts
+/scores/drafts/

@@ -10,6 +10,7 @@
     "preview": "vite preview",
     "test": "vitest run",
     "import-calendar": "node scripts/import-calendar.ts",
+    "score": "node scripts/score.ts",
     "deploy": "npm test && tsc --noEmit && cf deploy"
   },
   "dependencies": {
